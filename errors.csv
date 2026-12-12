@@ -1,0 +1,17 @@
+ticker,company,market,source,error
+5PGT.OL,5TH PLANET GAMES TR,Growth/Oslo candidate,Yahoo candidate,only 1 valid sessions
+AHTS.OL,AHTS GROUP LTD.,Growth/Oslo candidate,Yahoo candidate,only 9 valid sessions
+AJAXR.OL,AJAX RESOURCES PLC,Growth/Oslo candidate,Yahoo candidate,only 33 valid sessions
+BOHUS.OL,Bohus ASA,Oslo Børs,Euronext official,only 126 valid sessions
+CAPT.OL,Capital Tankers Corp.,Oslo Børs,Euronext official,only 166 valid sessions
+CDLR.OL,Cadeler plc,Oslo Børs,Euronext official,only 25 valid sessions
+COGLD-NOK.OL,EDR Certified Origin Physical G,Growth/Oslo candidate,Yahoo candidate,only 1 valid sessions
+CTUS.OL,CETUS MARITIME HOLDINGS LIMITED,Growth/Oslo candidate,Yahoo candidate,only 17 valid sessions
+EMGS.OL,Electromagnetic Geoservices ASA,Oslo Børs,Euronext official,no Yahoo Finance price data
+GENO.OL,General Oceans ASA,Oslo Børs,Euronext official,only 180 valid sessions
+GOLDR.OL,GOLD ROAD INTERNATIONAL P.L.C,Growth/Oslo candidate,Yahoo candidate,only 117 valid sessions
+HEDER.OL,Heder Bank ASA,Oslo Børs,Euronext official,only 11 valid sessions
+JACK.OL,JACKTEL AS,Growth/Oslo candidate,Yahoo candidate,only 181 valid sessions
+KMAR.OL,Kongsberg Maritime ASA,Oslo Børs,Euronext official,only 163 valid sessions
+OUTLT.OL,Outlet Group Holding ASA,Oslo Børs,Euronext official,only 56 valid sessions
+RECSI.OL,REC Silicon ASA,Oslo Børs,Euronext official,no Yahoo Finance price data

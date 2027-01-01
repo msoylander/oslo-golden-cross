@@ -1,0 +1,487 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Oslo Golden Cross Dashboard</title>
+<style>
+body{font-family:system-ui,-apple-system,sans-serif;margin:28px;background:#f6f7f9;color:#17202a}
+.cards{display:flex;gap:14px;flex-wrap:wrap;margin:20px 0} .card{background:white;padding:16px 22px;border-radius:12px;box-shadow:0 1px 4px #bbb}
+.big{font-size:28px;font-weight:700} table{border-collapse:collapse;width:100%;background:white} th,td{padding:9px 11px;border-bottom:1px solid #ddd;text-align:right}
+th:first-child,td:first-child,th:nth-child(2),td:nth-child(2),th:nth-child(3),td:nth-child(3),th:last-child,td:last-child{text-align:left}
+th{position:sticky;top:0;background:#17202a;color:white;cursor:pointer} .gold{background:#fff3b0;font-weight:700} .near{background:#e8f4ff}
+input{padding:10px;width:min(420px,90%);margin:10px 0 16px;border:1px solid #aaa;border-radius:8px}
+</style></head><body>
+<h1>Oslo Golden Cross Dashboard</h1>
+<p><strong>Signal definition:</strong> Golden Cross = SMA50 crossing from at/below SMA200 to above SMA200 on the latest available daily bar. “Approaching” = SMA50 within 2% below SMA200.</p>
+<p><strong>Technical Score / 80:</strong> new Golden Cross (20), rising SMA200 (15), bullish price structure (15), volume confirmation (15), and 3-month relative strength vs OSEBX (15). This is a screening score, not a buy signal. Fundamental/earnings points are not included yet.</p>
+<p>Generated 2027-01-01 22:23 UTC from Yahoo Finance daily price data.</p>
+<div class="cards"><div class="card"><div class="big">246</div>Oslo shares discovered</div>
+<div class="card"><div class="big">231</div>Successfully analysed</div>
+<div class="card"><div class="big">1</div>New Golden Crosses</div>
+<div class="card"><div class="big">13</div>Within 2% below crossover</div>
+<div class="card"><div class="big">15</div>Data errors</div></div>
+<input id="q" placeholder="Search company, ticker or status…" onkeyup="filterTable()">
+<table id="stocks"><thead><tr><th>Company</th><th>Ticker</th><th>Market</th><th>Price</th><th>SMA50</th><th>SMA200</th><th>50 vs 200</th><th>Score</th><th>SMA200 20d</th><th>Volume</th><th>RS vs OSEBX</th><th>Status</th></tr></thead>
+<tbody><tr class=""><td>Tekna Holding ASA</td><td>TEKNA.OL</td>
+<td>Oslo Børs</td><td>9.70</td><td>7.15</td><td>5.31</td>
+<td data-order="34.641">+34.64%</td><td data-order="60"><strong>60/80</strong></td><td>+9.55%</td><td>3.20×</td><td>+49.89%</td><td>ABOVE</td></tr><tr class=""><td>IDEX Biometrics ASA</td><td>IDEX.OL</td>
+<td>Oslo Børs</td><td>12.25</td><td>10.17</td><td>8.61</td>
+<td data-order="18.083">+18.08%</td><td data-order="60"><strong>60/80</strong></td><td>+6.52%</td><td>4.42×</td><td>+117.98%</td><td>ABOVE</td></tr><tr class=""><td>Klaveness Combination Carriers ASA</td><td>KCC.OL</td>
+<td>Oslo Børs</td><td>119.40</td><td>108.81</td><td>98.27</td>
+<td data-order="10.722">+10.72%</td><td data-order="60"><strong>60/80</strong></td><td>+2.62%</td><td>4.49×</td><td>+11.64%</td><td>ABOVE</td></tr><tr class=""><td>AF Gruppen ASA</td><td>AFG.OL</td>
+<td>Oslo Børs</td><td>231.50</td><td>204.50</td><td>186.56</td>
+<td data-order="9.612">+9.61%</td><td data-order="60"><strong>60/80</strong></td><td>+2.45%</td><td>1.51×</td><td>+14.95%</td><td>ABOVE</td></tr><tr class=""><td>Integrated Wind Solutions ASA</td><td>IWS.OL</td>
+<td>Oslo Børs</td><td>77.00</td><td>63.36</td><td>58.31</td>
+<td data-order="8.671">+8.67%</td><td data-order="60"><strong>60/80</strong></td><td>+2.05%</td><td>1.92×</td><td>+26.56%</td><td>ABOVE</td></tr><tr class=""><td>Gentian Diagnostics ASA</td><td>GENT.OL</td>
+<td>Oslo Børs</td><td>47.80</td><td>41.15</td><td>39.31</td>
+<td data-order="4.701">+4.70%</td><td data-order="60"><strong>60/80</strong></td><td>+1.07%</td><td>9.52×</td><td>+23.98%</td><td>ABOVE</td></tr><tr class=""><td>Moreld ASA</td><td>MORLD.OL</td>
+<td>Oslo Børs</td><td>32.45</td><td>27.45</td><td>21.78</td>
+<td data-order="26.05">+26.05%</td><td data-order="55"><strong>55/80</strong></td><td>+7.44%</td><td>1.38×</td><td>+39.19%</td><td>ABOVE</td></tr><tr class=""><td>Nekkar ASA</td><td>NKR.OL</td>
+<td>Oslo Børs</td><td>24.10</td><td>20.03</td><td>15.91</td>
+<td data-order="25.869">+25.87%</td><td data-order="55"><strong>55/80</strong></td><td>+5.94%</td><td>1.24×</td><td>+62.98%</td><td>ABOVE</td></tr><tr class=""><td>Sentia ASA</td><td>SNTIA.OL</td>
+<td>Oslo Børs</td><td>106.40</td><td>93.67</td><td>81.79</td>
+<td data-order="14.531">+14.53%</td><td data-order="55"><strong>55/80</strong></td><td>+4.72%</td><td>1.21×</td><td>+19.03%</td><td>ABOVE</td></tr><tr class=""><td>ArcticZymes Technologies ASA</td><td>AZT.OL</td>
+<td>Oslo Børs</td><td>24.80</td><td>22.26</td><td>20.67</td>
+<td data-order="7.696">+7.70%</td><td data-order="55"><strong>55/80</strong></td><td>+0.68%</td><td>4.80×</td><td>+16.01%</td><td>ABOVE</td></tr><tr class=""><td>Eidesvik Offshore ASA</td><td>EIOF.OL</td>
+<td>Oslo Børs</td><td>18.90</td><td>17.36</td><td>16.29</td>
+<td data-order="6.52">+6.52%</td><td data-order="55"><strong>55/80</strong></td><td>+2.90%</td><td>2.32×</td><td>+7.71%</td><td>ABOVE</td></tr><tr class=""><td>Atea ASA</td><td>ATEA.OL</td>
+<td>Oslo Børs</td><td>193.40</td><td>170.59</td><td>160.79</td>
+<td data-order="6.089">+6.09%</td><td data-order="55"><strong>55/80</strong></td><td>+2.75%</td><td>1.28×</td><td>+14.33%</td><td>ABOVE</td></tr><tr class=""><td>Solstad Maritime ASA</td><td>SOMA.OL</td>
+<td>Oslo Børs</td><td>32.15</td><td>28.30</td><td>26.74</td>
+<td data-order="5.817">+5.82%</td><td data-order="55"><strong>55/80</strong></td><td>+2.96%</td><td>1.44×</td><td>+10.80%</td><td>ABOVE</td></tr><tr class=""><td>Medistim ASA</td><td>MEDI.OL</td>
+<td>Oslo Børs</td><td>351.00</td><td>326.80</td><td>255.45</td>
+<td data-order="27.932">+27.93%</td><td data-order="50"><strong>50/80</strong></td><td>+6.10%</td><td>1.07×</td><td>+34.31%</td><td>ABOVE</td></tr><tr class=""><td>Veidekke ASA</td><td>VEI.OL</td>
+<td>Oslo Børs</td><td>251.50</td><td>229.52</td><td>200.15</td>
+<td data-order="14.675">+14.68%</td><td data-order="50"><strong>50/80</strong></td><td>+3.15%</td><td>1.02×</td><td>+11.42%</td><td>ABOVE</td></tr><tr class=""><td>Smartoptics Group ASA</td><td>SMOP.OL</td>
+<td>Oslo Børs</td><td>68.40</td><td>56.70</td><td>50.84</td>
+<td data-order="11.536">+11.54%</td><td data-order="50"><strong>50/80</strong></td><td>+5.61%</td><td>1.11×</td><td>+34.61%</td><td>ABOVE</td></tr><tr class=""><td>SATS ASA</td><td>SATS.OL</td>
+<td>Oslo Børs</td><td>49.10</td><td>46.25</td><td>43.05</td>
+<td data-order="7.439">+7.44%</td><td data-order="50"><strong>50/80</strong></td><td>+1.51%</td><td>1.06×</td><td>+10.52%</td><td>ABOVE</td></tr><tr class=""><td>Subsea 7 SA</td><td>SUBC.OL</td>
+<td>Oslo Børs</td><td>413.60</td><td>347.65</td><td>325.97</td>
+<td data-order="6.65">+6.65%</td><td data-order="50"><strong>50/80</strong></td><td>+4.44%</td><td>1.04×</td><td>+21.71%</td><td>ABOVE</td></tr><tr class=""><td>ININ GROUP AS</td><td>ININ.OL</td>
+<td>Growth/Oslo candidate</td><td>3.50</td><td>3.31</td><td>3.19</td>
+<td data-order="3.933">+3.93%</td><td data-order="50"><strong>50/80</strong></td><td>+1.05%</td><td>1.77×</td><td>+3.14%</td><td>ABOVE</td></tr><tr class=""><td>Cloudberry Clean Energy ASA</td><td>CLOUD.OL</td>
+<td>Oslo Børs</td><td>14.04</td><td>12.90</td><td>12.71</td>
+<td data-order="1.538">+1.54%</td><td data-order="50"><strong>50/80</strong></td><td>+0.46%</td><td>1.49×</td><td>+13.02%</td><td>ABOVE / CLOSE</td></tr><tr class=""><td>3030 DVD AS</td><td>DVD.OL</td>
+<td>Growth/Oslo candidate</td><td>2.37</td><td>2.45</td><td>1.72</td>
+<td data-order="42.371">+42.37%</td><td data-order="48"><strong>48/80</strong></td><td>+7.33%</td><td>1.37×</td><td>+53.49%</td><td>ABOVE</td></tr><tr class=""><td>Hunter Group ASA</td><td>HUNT.OL</td>
+<td>Euronext Expand Oslo</td><td>34.65</td><td>21.20</td><td>11.96</td>
+<td data-order="77.189">+77.19%</td><td data-order="45"><strong>45/80</strong></td><td>+24.25%</td><td>0.80×</td><td>+78.75%</td><td>ABOVE</td></tr><tr class=""><td>Okeanis Eco Tankers Corp.</td><td>OET.OL</td>
+<td>Oslo Børs</td><td>963.00</td><td>827.05</td><td>633.52</td>
+<td data-order="30.55">+30.55%</td><td data-order="45"><strong>45/80</strong></td><td>+6.35%</td><td>0.67×</td><td>+19.15%</td><td>ABOVE</td></tr><tr class=""><td>Zaptec ASA</td><td>ZAP.OL</td>
+<td>Oslo Børs</td><td>77.90</td><td>62.42</td><td>50.06</td>
+<td data-order="24.678">+24.68%</td><td data-order="45"><strong>45/80</strong></td><td>+8.81%</td><td>0.90×</td><td>+19.89%</td><td>ABOVE</td></tr><tr class=""><td>Goodtech ASA</td><td>GOD.OL</td>
+<td>Oslo Børs</td><td>17.80</td><td>15.32</td><td>12.45</td>
+<td data-order="23.078">+23.08%</td><td data-order="45"><strong>45/80</strong></td><td>+6.40%</td><td>0.94×</td><td>+21.73%</td><td>ABOVE</td></tr><tr class=""><td>OKEA ASA</td><td>OKEA.OL</td>
+<td>Oslo Børs</td><td>50.70</td><td>45.95</td><td>38.59</td>
+<td data-order="19.069">+19.07%</td><td data-order="45"><strong>45/80</strong></td><td>+5.46%</td><td>0.84×</td><td>+27.38%</td><td>ABOVE</td></tr><tr class=""><td>Endúr ASA</td><td>ENDUR.OL</td>
+<td>Oslo Børs</td><td>166.60</td><td>141.32</td><td>119.42</td>
+<td data-order="18.341">+18.34%</td><td data-order="45"><strong>45/80</strong></td><td>+4.32%</td><td>0.77×</td><td>+47.57%</td><td>ABOVE</td></tr><tr class=""><td>KID ASA</td><td>KID.OL</td>
+<td>Oslo Børs</td><td>153.80</td><td>146.55</td><td>128.30</td>
+<td data-order="14.222">+14.22%</td><td data-order="45"><strong>45/80</strong></td><td>+2.87%</td><td>0.62×</td><td>+25.86%</td><td>ABOVE</td></tr><tr class=""><td>DNO ASA</td><td>DNO.OL</td>
+<td>Oslo Børs</td><td>21.66</td><td>21.26</td><td>18.70</td>
+<td data-order="13.724">+13.72%</td><td data-order="45"><strong>45/80</strong></td><td>+3.04%</td><td>0.64×</td><td>+10.25%</td><td>ABOVE</td></tr><tr class=""><td>Odfjell Drilling Ltd</td><td>ODL.OL</td>
+<td>Oslo Børs</td><td>113.00</td><td>104.50</td><td>93.32</td>
+<td data-order="11.986">+11.99%</td><td data-order="45"><strong>45/80</strong></td><td>+1.41%</td><td>0.85×</td><td>+10.03%</td><td>ABOVE</td></tr><tr class=""><td>CMB.TECH NV</td><td>CMBTO.OL</td>
+<td>Oslo Børs</td><td>219.00</td><td>175.86</td><td>157.04</td>
+<td data-order="11.981">+11.98%</td><td data-order="45"><strong>45/80</strong></td><td>+4.14%</td><td>0.83×</td><td>+14.17%</td><td>ABOVE</td></tr><tr class=""><td>Bouvet ASA</td><td>BOUV.OL</td>
+<td>Oslo Børs</td><td>56.60</td><td>51.50</td><td>47.28</td>
+<td data-order="8.933">+8.93%</td><td data-order="45"><strong>45/80</strong></td><td>+1.47%</td><td>0.71×</td><td>+15.30%</td><td>ABOVE</td></tr><tr class=""><td>Solstad Offshore ASA</td><td>SOFF.OL</td>
+<td>Oslo Børs</td><td>78.20</td><td>70.09</td><td>64.61</td>
+<td data-order="8.482">+8.48%</td><td data-order="45"><strong>45/80</strong></td><td>+3.81%</td><td>1.05×</td><td>+9.76%</td><td>ABOVE</td></tr><tr class=""><td>Paratus Energy Services Ltd.</td><td>PLSV.OL</td>
+<td>Oslo Børs</td><td>53.40</td><td>48.79</td><td>45.13</td>
+<td data-order="8.121">+8.12%</td><td data-order="45"><strong>45/80</strong></td><td>+2.36%</td><td>0.92×</td><td>+12.92%</td><td>ABOVE</td></tr><tr class=""><td>DOF Group ASA</td><td>DOFG.OL</td>
+<td>Oslo Børs</td><td>154.90</td><td>134.06</td><td>124.58</td>
+<td data-order="7.611">+7.61%</td><td data-order="45"><strong>45/80</strong></td><td>+2.70%</td><td>0.86×</td><td>+20.10%</td><td>ABOVE</td></tr><tr class=""><td>Soiltech ASA</td><td>STECH.OL</td>
+<td>Oslo Børs</td><td>98.60</td><td>92.44</td><td>86.72</td>
+<td data-order="6.595">+6.59%</td><td data-order="45"><strong>45/80</strong></td><td>+1.59%</td><td>0.87×</td><td>+16.47%</td><td>ABOVE</td></tr><tr class=""><td>Protector Forsikring ASA</td><td>PROT.OL</td>
+<td>Oslo Børs</td><td>529.00</td><td>486.21</td><td>468.12</td>
+<td data-order="3.864">+3.86%</td><td data-order="45"><strong>45/80</strong></td><td>+0.66%</td><td>1.03×</td><td>+20.14%</td><td>ABOVE</td></tr><tr class=""><td>BEWi ASA</td><td>BEWI.OL</td>
+<td>Oslo Børs</td><td>18.30</td><td>17.72</td><td>17.17</td>
+<td data-order="3.2">+3.20%</td><td data-order="45"><strong>45/80</strong></td><td>+1.89%</td><td>1.97×</td><td>-12.20%</td><td>ABOVE</td></tr><tr class=""><td>Pioneer Property Group ASA</td><td>PPG.OL</td>
+<td>Euronext Expand Oslo</td><td>105.00</td><td>103.98</td><td>101.24</td>
+<td data-order="2.705">+2.71%</td><td data-order="45"><strong>45/80</strong></td><td>+1.02%</td><td>1.77×</td><td>-4.11%</td><td>ABOVE</td></tr><tr class=""><td>TGS ASA</td><td>TGS.OL</td>
+<td>Oslo Børs</td><td>156.20</td><td>137.87</td><td>135.65</td>
+<td data-order="1.638">+1.64%</td><td data-order="45"><strong>45/80</strong></td><td>+2.65%</td><td>0.74×</td><td>+10.97%</td><td>ABOVE / CLOSE</td></tr><tr class=""><td>Polaris Media ASA</td><td>POL.OL</td>
+<td>Oslo Børs</td><td>62.00</td><td>59.91</td><td>59.42</td>
+<td data-order="0.826">+0.83%</td><td data-order="45"><strong>45/80</strong></td><td>+1.23%</td><td>1.33×</td><td>+0.61%</td><td>ABOVE / CLOSE</td></tr><tr class=""><td>Frontline plc</td><td>FRO.OL</td>
+<td>Oslo Børs</td><td>546.80</td><td>468.71</td><td>402.50</td>
+<td data-order="16.449">+16.45%</td><td data-order="40"><strong>40/80</strong></td><td>+3.94%</td><td>0.84×</td><td>+9.83%</td><td>ABOVE</td></tr><tr class=""><td>AutoStore Holdings Ltd.</td><td>AUTO.OL</td>
+<td>Oslo Børs</td><td>17.77</td><td>15.85</td><td>13.72</td>
+<td data-order="15.516">+15.52%</td><td data-order="40"><strong>40/80</strong></td><td>+4.48%</td><td>0.57×</td><td>+9.02%</td><td>ABOVE</td></tr><tr class=""><td>Bonheur ASA</td><td>BONHR.OL</td>
+<td>Oslo Børs</td><td>301.00</td><td>279.48</td><td>252.04</td>
+<td data-order="10.888">+10.89%</td><td data-order="40"><strong>40/80</strong></td><td>+1.81%</td><td>0.77×</td><td>+8.89%</td><td>ABOVE</td></tr><tr class=""><td>SPAREBANK 1 NORD-NORGE</td><td>NONG.OL</td>
+<td>Growth/Oslo candidate</td><td>188.92</td><td>181.58</td><td>164.72</td>
+<td data-order="10.233">+10.23%</td><td data-order="40"><strong>40/80</strong></td><td>+2.09%</td><td>1.14×</td><td>+2.60%</td><td>ABOVE</td></tr><tr class=""><td>NORDIC AQUA PARTNERS AS</td><td>NOAP.OL</td>
+<td>Growth/Oslo candidate</td><td>96.40</td><td>93.39</td><td>85.16</td>
+<td data-order="9.662">+9.66%</td><td data-order="40"><strong>40/80</strong></td><td>+2.01%</td><td>0.44×</td><td>+6.02%</td><td>ABOVE</td></tr><tr class=""><td>Oncoinvent ASA</td><td>ONCIN.OL</td>
+<td>Oslo Børs</td><td>96.40</td><td>75.83</td><td>69.28</td>
+<td data-order="9.442">+9.44%</td><td data-order="40"><strong>40/80</strong></td><td>+6.59%</td><td>0.96×</td><td>+7.86%</td><td>ABOVE</td></tr><tr class=""><td>Kongsberg Gruppen ASA</td><td>KOG.OL</td>
+<td>Oslo Børs</td><td>406.60</td><td>358.67</td><td>328.80</td>
+<td data-order="9.085">+9.09%</td><td data-order="40"><strong>40/80</strong></td><td>+0.18%</td><td>0.86×</td><td>+21.55%</td><td>ABOVE</td></tr><tr class=""><td>Gjensidige Forsikring ASA</td><td>GJF.OL</td>
+<td>Oslo Børs</td><td>295.60</td><td>280.07</td><td>269.11</td>
+<td data-order="4.073">+4.07%</td><td data-order="40"><strong>40/80</strong></td><td>+1.45%</td><td>0.98×</td><td>+8.66%</td><td>ABOVE</td></tr><tr class=""><td>AURSKOG SPAREBANK</td><td>AURG.OL</td>
+<td>Growth/Oslo candidate</td><td>269.00</td><td>262.35</td><td>257.99</td>
+<td data-order="1.691">+1.69%</td><td data-order="40"><strong>40/80</strong></td><td>+0.62%</td><td>1.97×</td><td>-1.49%</td><td>ABOVE / CLOSE</td></tr><tr class="gold"><td>Borregaard ASA</td><td>BRG.OL</td>
+<td>Oslo Børs</td><td>163.60</td><td>154.42</td><td>154.04</td>
+<td data-order="0.245">+0.24%</td><td data-order="40"><strong>40/80</strong></td><td>-0.75%</td><td>0.87×</td><td>+0.54%</td><td>NEW GOLDEN CROSS</td></tr><tr class=""><td>Pexip Holding ASA</td><td>PEXIP.OL</td>
+<td>Oslo Børs</td><td>83.10</td><td>74.62</td><td>74.50</td>
+<td data-order="0.161">+0.16%</td><td data-order="40"><strong>40/80</strong></td><td>+2.86%</td><td>0.92×</td><td>+6.89%</td><td>ABOVE / CLOSE</td></tr><tr class=""><td>Fjord Defence Group ASA</td><td>DFENS.OL</td>
+<td>Oslo Børs</td><td>17.00</td><td>13.78</td><td>14.90</td>
+<td data-order="-7.526">-7.53%</td><td data-order="40"><strong>40/80</strong></td><td>+0.17%</td><td>3.53×</td><td>+17.63%</td><td>BELOW</td></tr><tr class=""><td>NORCOD</td><td>NCOD.OL</td>
+<td>Growth/Oslo candidate</td><td>20.00</td><td>20.11</td><td>13.38</td>
+<td data-order="50.278">+50.28%</td><td data-order="38"><strong>38/80</strong></td><td>+7.36%</td><td>0.27×</td><td>+41.50%</td><td>ABOVE</td></tr><tr class=""><td>Wilh. Wilhelmsen Holding ASA</td><td>WWI.OL</td>
+<td>Oslo Børs</td><td>1012.00</td><td>914.59</td><td>794.95</td>
+<td data-order="15.05">+15.05%</td><td data-order="35"><strong>35/80</strong></td><td>+2.98%</td><td>0.60×</td><td>+2.23%</td><td>ABOVE</td></tr><tr class=""><td>BW LPG Limited</td><td>BWLPG.OL</td>
+<td>Oslo Børs</td><td>245.60</td><td>215.86</td><td>192.26</td>
+<td data-order="12.273">+12.27%</td><td data-order="35"><strong>35/80</strong></td><td>+4.28%</td><td>0.98×</td><td>+2.35%</td><td>ABOVE</td></tr><tr class=""><td>Mowi ASA</td><td>MOWI.OL</td>
+<td>Oslo Børs</td><td>225.80</td><td>222.86</td><td>203.84</td>
+<td data-order="9.329">+9.33%</td><td data-order="35"><strong>35/80</strong></td><td>+0.47%</td><td>0.96×</td><td>+6.60%</td><td>ABOVE</td></tr><tr class=""><td>BYGGMA</td><td>BMA.OL</td>
+<td>Growth/Oslo candidate</td><td>26.80</td><td>23.88</td><td>21.99</td>
+<td data-order="8.592">+8.59%</td><td data-order="35"><strong>35/80</strong></td><td>+4.22%</td><td>1.15×</td><td>-1.68%</td><td>ABOVE</td></tr><tr class=""><td>SPAREBANK 1 SMN</td><td>MING.OL</td>
+<td>Growth/Oslo candidate</td><td>224.05</td><td>219.24</td><td>205.85</td>
+<td data-order="6.505">+6.50%</td><td data-order="35"><strong>35/80</strong></td><td>+1.10%</td><td>1.04×</td><td>-2.88%</td><td>ABOVE</td></tr><tr class=""><td>NRC Group ASA</td><td>NRC.OL</td>
+<td>Oslo Børs</td><td>10.56</td><td>9.34</td><td>8.80</td>
+<td data-order="6.144">+6.14%</td><td data-order="35"><strong>35/80</strong></td><td>+1.77%</td><td>0.77×</td><td>+2.97%</td><td>ABOVE</td></tr><tr class=""><td>Storebrand ASA</td><td>STB.OL</td>
+<td>Oslo Børs</td><td>209.20</td><td>200.76</td><td>190.07</td>
+<td data-order="5.621">+5.62%</td><td data-order="35"><strong>35/80</strong></td><td>+1.73%</td><td>0.91×</td><td>+2.89%</td><td>ABOVE</td></tr><tr class=""><td>Himalaya Shipping Ltd</td><td>HSHP.OL</td>
+<td>Oslo Børs</td><td>179.20</td><td>155.81</td><td>147.57</td>
+<td data-order="5.583">+5.58%</td><td data-order="35"><strong>35/80</strong></td><td>+2.34%</td><td>0.79×</td><td>+0.20%</td><td>ABOVE</td></tr><tr class=""><td>Jinhui Shipping and Transportation Limit</td><td>JIN.OL</td>
+<td>Oslo Børs</td><td>6.82</td><td>6.68</td><td>6.39</td>
+<td data-order="4.648">+4.65%</td><td data-order="35"><strong>35/80</strong></td><td>+1.76%</td><td>1.16×</td><td>-2.53%</td><td>ABOVE</td></tr><tr class=""><td>BALTIC SEA PROPERTIES</td><td>BALT.OL</td>
+<td>Growth/Oslo candidate</td><td>49.80</td><td>48.55</td><td>47.28</td>
+<td data-order="2.673">+2.67%</td><td data-order="35"><strong>35/80</strong></td><td>+0.70%</td><td>1.47×</td><td>-5.96%</td><td>ABOVE</td></tr><tr class=""><td>NORAM DRILLING AS</td><td>NORAM.OL</td>
+<td>Growth/Oslo candidate</td><td>46.35</td><td>43.89</td><td>43.02</td>
+<td data-order="2.033">+2.03%</td><td data-order="35"><strong>35/80</strong></td><td>+1.81%</td><td>0.77×</td><td>+2.80%</td><td>ABOVE</td></tr><tr class=""><td>Nordic Semiconductor ASA</td><td>NOD.OL</td>
+<td>Oslo Børs</td><td>193.80</td><td>179.74</td><td>176.77</td>
+<td data-order="1.681">+1.68%</td><td data-order="35"><strong>35/80</strong></td><td>+2.46%</td><td>0.82×</td><td>+0.46%</td><td>ABOVE / CLOSE</td></tr><tr class=""><td>Voss Veksel- og Landmandsbank ASA</td><td>VVL.OL</td>
+<td>Oslo Børs</td><td>472.00</td><td>438.12</td><td>450.78</td>
+<td data-order="-2.807">-2.81%</td><td data-order="35"><strong>35/80</strong></td><td>+1.14%</td><td>4.45×</td><td>+4.21%</td><td>BELOW</td></tr><tr class=""><td>SpareBank 1 Sør-Norge ASA</td><td>SB1NO.OL</td>
+<td>Oslo Børs</td><td>227.00</td><td>230.21</td><td>212.26</td>
+<td data-order="8.457">+8.46%</td><td data-order="33"><strong>33/80</strong></td><td>+1.47%</td><td>1.27×</td><td>-5.34%</td><td>ABOVE</td></tr><tr class=""><td>Wallenius Wilhelmsen ASA</td><td>WAWI.OL</td>
+<td>Oslo Børs</td><td>181.40</td><td>167.85</td><td>149.01</td>
+<td data-order="12.638">+12.64%</td><td data-order="30"><strong>30/80</strong></td><td>+3.02%</td><td>0.39×</td><td>-6.27%</td><td>ABOVE</td></tr><tr class=""><td>HUDDLESTOCK FINTECH</td><td>HUDL.OL</td>
+<td>Growth/Oslo candidate</td><td>0.57</td><td>0.66</td><td>0.59</td>
+<td data-order="12.159">+12.16%</td><td data-order="30"><strong>30/80</strong></td><td>+0.48%</td><td>1.56×</td><td>+4.91%</td><td>ABOVE</td></tr><tr class=""><td>Hafnia Limited</td><td>HAFNI.OL</td>
+<td>Oslo Børs</td><td>92.35</td><td>89.16</td><td>80.39</td>
+<td data-order="10.899">+10.90%</td><td data-order="30"><strong>30/80</strong></td><td>+2.05%</td><td>0.52×</td><td>-9.61%</td><td>ABOVE</td></tr><tr class=""><td>CAMBI ASA</td><td>CAMBI.OL</td>
+<td>Growth/Oslo candidate</td><td>24.90</td><td>24.00</td><td>21.73</td>
+<td data-order="10.428">+10.43%</td><td data-order="30"><strong>30/80</strong></td><td>+3.39%</td><td>0.54×</td><td>-1.96%</td><td>ABOVE</td></tr><tr class=""><td>MÅSØVAL AS</td><td>MAS.OL</td>
+<td>Growth/Oslo candidate</td><td>38.80</td><td>38.62</td><td>35.68</td>
+<td data-order="8.239">+8.24%</td><td data-order="30"><strong>30/80</strong></td><td>+4.48%</td><td>0.62×</td><td>-3.45%</td><td>ABOVE</td></tr><tr class=""><td>Höegh Autoliners ASA</td><td>HAUTO.OL</td>
+<td>Oslo Børs</td><td>176.90</td><td>167.87</td><td>155.40</td>
+<td data-order="8.024">+8.02%</td><td data-order="30"><strong>30/80</strong></td><td>+3.18%</td><td>0.91×</td><td>-9.49%</td><td>ABOVE</td></tr><tr class=""><td>Hexagon Composites ASA</td><td>HEX.OL</td>
+<td>Oslo Børs</td><td>13.08</td><td>12.02</td><td>11.20</td>
+<td data-order="7.344">+7.34%</td><td data-order="30"><strong>30/80</strong></td><td>+3.91%</td><td>0.88×</td><td>-3.05%</td><td>ABOVE</td></tr><tr class=""><td>DNB Bank ASA</td><td>DNB.OL</td>
+<td>Oslo Børs</td><td>321.80</td><td>321.73</td><td>303.41</td>
+<td data-order="6.038">+6.04%</td><td data-order="30"><strong>30/80</strong></td><td>+1.35%</td><td>0.99×</td><td>-3.66%</td><td>ABOVE</td></tr><tr class=""><td>INSTABANK</td><td>INSTA.OL</td>
+<td>Growth/Oslo candidate</td><td>4.49</td><td>4.78</td><td>4.55</td>
+<td data-order="4.924">+4.92%</td><td data-order="30"><strong>30/80</strong></td><td>+1.26%</td><td>36.75×</td><td>-14.85%</td><td>ABOVE</td></tr><tr class=""><td>Awilco LNG ASA</td><td>ALNG.OL</td>
+<td>Euronext Expand Oslo</td><td>3.72</td><td>3.72</td><td>3.55</td>
+<td data-order="4.766">+4.77%</td><td data-order="30"><strong>30/80</strong></td><td>+0.62%</td><td>0.52×</td><td>+2.27%</td><td>ABOVE</td></tr><tr class=""><td>Arendals Fossekompani ASA</td><td>AFK.OL</td>
+<td>Oslo Børs</td><td>193.00</td><td>188.31</td><td>181.51</td>
+<td data-order="3.745">+3.75%</td><td data-order="30"><strong>30/80</strong></td><td>+1.31%</td><td>0.56×</td><td>-4.51%</td><td>ABOVE</td></tr><tr class=""><td>SoftwareOne Holding AG</td><td>SWON.OL</td>
+<td>Oslo Børs</td><td>99.80</td><td>99.41</td><td>97.19</td>
+<td data-order="2.283">+2.28%</td><td data-order="30"><strong>30/80</strong></td><td>+1.13%</td><td>0.32×</td><td>-2.46%</td><td>ABOVE</td></tr><tr class=""><td>AASEN SPAREBANK</td><td>AASB.OL</td>
+<td>Growth/Oslo candidate</td><td>140.00</td><td>138.24</td><td>136.19</td>
+<td data-order="1.509">+1.51%</td><td data-order="30"><strong>30/80</strong></td><td>+0.71%</td><td>1.06×</td><td>-1.85%</td><td>ABOVE / CLOSE</td></tr><tr class=""><td>Elkem ASA</td><td>ELK.OL</td>
+<td>Oslo Børs</td><td>34.90</td><td>32.20</td><td>31.79</td>
+<td data-order="1.303">+1.30%</td><td data-order="30"><strong>30/80</strong></td><td>+1.43%</td><td>0.71×</td><td>-2.91%</td><td>ABOVE / CLOSE</td></tr><tr class=""><td>Orkla ASA</td><td>ORK.OL</td>
+<td>Oslo Børs</td><td>111.40</td><td>104.73</td><td>103.62</td>
+<td data-order="1.075">+1.07%</td><td data-order="30"><strong>30/80</strong></td><td>-0.95%</td><td>0.93×</td><td>+14.49%</td><td>ABOVE / CLOSE</td></tr><tr class=""><td>PetroNor E&amp;P ASA</td><td>PNOR.OL</td>
+<td>Oslo Børs</td><td>12.28</td><td>11.66</td><td>11.55</td>
+<td data-order="0.956">+0.96%</td><td data-order="30"><strong>30/80</strong></td><td>+2.75%</td><td>0.47×</td><td>-5.72%</td><td>ABOVE / CLOSE</td></tr><tr class=""><td>Kongsberg Automotive ASA</td><td>KOA.OL</td>
+<td>Oslo Børs</td><td>2.14</td><td>2.04</td><td>2.03</td>
+<td data-order="0.356">+0.36%</td><td data-order="30"><strong>30/80</strong></td><td>-0.13%</td><td>1.39×</td><td>+0.12%</td><td>ABOVE / CLOSE</td></tr><tr class="near"><td>GOLDEN ENERGY OFFSHORE SERVICES</td><td>GEOS.OL</td>
+<td>Growth/Oslo candidate</td><td>6.55</td><td>6.31</td><td>6.41</td>
+<td data-order="-1.557">-1.56%</td><td data-order="30"><strong>30/80</strong></td><td>+1.63%</td><td>1.92×</td><td>-4.01%</td><td>APPROACHING</td></tr><tr class=""><td>Havila Shipping ASA</td><td>HAVI.OL</td>
+<td>Oslo Børs</td><td>1.40</td><td>0.84</td><td>1.08</td>
+<td data-order="-22.315">-22.32%</td><td data-order="30"><strong>30/80</strong></td><td>-1.43%</td><td>11.60×</td><td>+27.78%</td><td>BELOW</td></tr><tr class=""><td>Techstep ASA</td><td>TECH.OL</td>
+<td>Oslo Børs</td><td>2.77</td><td>1.74</td><td>5.28</td>
+<td data-order="-66.998">-67.00%</td><td data-order="30"><strong>30/80</strong></td><td>-14.86%</td><td>3.12×</td><td>+44.10%</td><td>BELOW</td></tr><tr class=""><td>SalMar ASA</td><td>SALM.OL</td>
+<td>Oslo Børs</td><td>555.50</td><td>576.36</td><td>546.50</td>
+<td data-order="5.464">+5.46%</td><td data-order="28"><strong>28/80</strong></td><td>+0.07%</td><td>1.35×</td><td>-8.44%</td><td>ABOVE</td></tr><tr class=""><td>Vår Energi ASA</td><td>VAR.OL</td>
+<td>Oslo Børs</td><td>45.78</td><td>47.85</td><td>45.73</td>
+<td data-order="4.639">+4.64%</td><td data-order="28"><strong>28/80</strong></td><td>+2.29%</td><td>1.10×</td><td>-12.94%</td><td>ABOVE</td></tr><tr class=""><td>Odfjell SE</td><td>ODF.OL</td>
+<td>Oslo Børs</td><td>139.60</td><td>123.63</td><td>115.84</td>
+<td data-order="6.723">+6.72%</td><td data-order="25"><strong>25/80</strong></td><td>+0.99%</td><td>0.75×</td><td>-0.91%</td><td>ABOVE</td></tr><tr class=""><td>Elopak ASA</td><td>ELO.OL</td>
+<td>Oslo Børs</td><td>39.20</td><td>36.71</td><td>35.58</td>
+<td data-order="3.163">+3.16%</td><td data-order="25"><strong>25/80</strong></td><td>-3.14%</td><td>0.87×</td><td>+8.02%</td><td>ABOVE</td></tr><tr class=""><td>Stolt-Nielsen Limited</td><td>SNI.OL</td>
+<td>Oslo Børs</td><td>358.00</td><td>332.52</td><td>322.76</td>
+<td data-order="3.022">+3.02%</td><td data-order="25"><strong>25/80</strong></td><td>+0.34%</td><td>0.66×</td><td>-9.55%</td><td>ABOVE</td></tr><tr class=""><td>StrongPoint ASA</td><td>STRO.OL</td>
+<td>Oslo Børs</td><td>9.52</td><td>10.45</td><td>10.26</td>
+<td data-order="1.829">+1.83%</td><td data-order="25"><strong>25/80</strong></td><td>+0.53%</td><td>7.53×</td><td>-8.41%</td><td>ABOVE / CLOSE</td></tr><tr class=""><td>Saga Pure ASA</td><td>SAGA.OL</td>
+<td>Oslo Børs</td><td>1.59</td><td>1.57</td><td>1.54</td>
+<td data-order="1.713">+1.71%</td><td data-order="25"><strong>25/80</strong></td><td>+0.66%</td><td>0.29×</td><td>-2.98%</td><td>ABOVE / CLOSE</td></tr><tr class=""><td>B2 Impact ASA</td><td>B2I.OL</td>
+<td>Oslo Børs</td><td>24.50</td><td>23.94</td><td>23.63</td>
+<td data-order="1.306">+1.31%</td><td data-order="25"><strong>25/80</strong></td><td>+0.79%</td><td>0.42×</td><td>-4.11%</td><td>ABOVE / CLOSE</td></tr><tr class="near"><td>SPAREBANKEN MØRE</td><td>MORG.OL</td>
+<td>Growth/Oslo candidate</td><td>114.94</td><td>110.74</td><td>111.28</td>
+<td data-order="-0.484">-0.48%</td><td data-order="25"><strong>25/80</strong></td><td>+0.34%</td><td>1.74×</td><td>-1.56%</td><td>APPROACHING</td></tr><tr class="near"><td>Link Mobility Group Holding ASA</td><td>LINK.OL</td>
+<td>Oslo Børs</td><td>24.22</td><td>24.45</td><td>24.60</td>
+<td data-order="-0.608">-0.61%</td><td data-order="25"><strong>25/80</strong></td><td>+1.17%</td><td>1.33×</td><td>-1.16%</td><td>APPROACHING</td></tr><tr class=""><td>Akastor ASA</td><td>AKAST.OL</td>
+<td>Oslo Børs</td><td>10.88</td><td>9.87</td><td>10.18</td>
+<td data-order="-3.084">-3.08%</td><td data-order="25"><strong>25/80</strong></td><td>+0.57%</td><td>1.22×</td><td>+1.10%</td><td>BELOW</td></tr><tr class=""><td>Prosafe SE</td><td>PRS.OL</td>
+<td>Oslo Børs</td><td>5.20</td><td>4.28</td><td>4.45</td>
+<td data-order="-3.817">-3.82%</td><td data-order="25"><strong>25/80</strong></td><td>+2.10%</td><td>1.05×</td><td>+4.38%</td><td>BELOW</td></tr><tr class=""><td>DOLPHIN DRILLING AS</td><td>DDRIL.OL</td>
+<td>Growth/Oslo candidate</td><td>3.19</td><td>2.34</td><td>2.43</td>
+<td data-order="-4.019">-4.02%</td><td data-order="25"><strong>25/80</strong></td><td>+0.80%</td><td>0.78×</td><td>+76.21%</td><td>BELOW</td></tr><tr class=""><td>BW Energy Limited</td><td>BWE.OL</td>
+<td>Oslo Børs</td><td>53.30</td><td>51.78</td><td>54.91</td>
+<td data-order="-5.702">-5.70%</td><td data-order="25"><strong>25/80</strong></td><td>+0.04%</td><td>1.57×</td><td>-12.54%</td><td>BELOW</td></tr><tr class=""><td>poLight ASA</td><td>PLT.OL</td>
+<td>Oslo Børs</td><td>13.52</td><td>13.72</td><td>10.99</td>
+<td data-order="24.907">+24.91%</td><td data-order="23"><strong>23/80</strong></td><td>+7.56%</td><td>0.66×</td><td>-17.76%</td><td>ABOVE</td></tr><tr class=""><td>CODELAB CAPITAL AS</td><td>CODE.OL</td>
+<td>Growth/Oslo candidate</td><td>4.45</td><td>4.61</td><td>3.78</td>
+<td data-order="21.957">+21.96%</td><td data-order="23"><strong>23/80</strong></td><td>+4.93%</td><td>0.59×</td><td>-18.98%</td><td>ABOVE</td></tr><tr class=""><td>ContextVision AB</td><td>CONTX.OL</td>
+<td>Oslo Børs</td><td>4.32</td><td>4.33</td><td>3.91</td>
+<td data-order="10.713">+10.71%</td><td data-order="23"><strong>23/80</strong></td><td>+3.04%</td><td>0.51×</td><td>-26.72%</td><td>ABOVE</td></tr><tr class=""><td>Equinor ASA</td><td>EQNR.OL</td>
+<td>Oslo Børs</td><td>395.10</td><td>397.37</td><td>373.95</td>
+<td data-order="6.265">+6.26%</td><td data-order="23"><strong>23/80</strong></td><td>+2.67%</td><td>0.78×</td><td>-5.73%</td><td>ABOVE</td></tr><tr class=""><td>BlueNord ASA</td><td>BNOR.OL</td>
+<td>Oslo Børs</td><td>520.00</td><td>540.76</td><td>512.65</td>
+<td data-order="5.484">+5.48%</td><td data-order="23"><strong>23/80</strong></td><td>+2.33%</td><td>0.45×</td><td>-14.01%</td><td>ABOVE</td></tr><tr class=""><td>M VEST WATER AS</td><td>MVW.OL</td>
+<td>Growth/Oslo candidate</td><td>6.40</td><td>6.74</td><td>6.40</td>
+<td data-order="5.31">+5.31%</td><td data-order="23"><strong>23/80</strong></td><td>+1.13%</td><td>0.25×</td><td>-20.79%</td><td>ABOVE</td></tr><tr class=""><td>SPAREBANK 1 HELGELAND</td><td>HELG.OL</td>
+<td>Growth/Oslo candidate</td><td>174.30</td><td>175.60</td><td>166.78</td>
+<td data-order="5.289">+5.29%</td><td data-order="23"><strong>23/80</strong></td><td>+0.79%</td><td>1.15×</td><td>-5.96%</td><td>ABOVE</td></tr><tr class=""><td>Petrolia SE</td><td>PSE.OL</td>
+<td>Oslo Børs</td><td>6.10</td><td>6.13</td><td>5.92</td>
+<td data-order="3.578">+3.58%</td><td data-order="23"><strong>23/80</strong></td><td>+2.62%</td><td>0.77×</td><td>-3.33%</td><td>ABOVE</td></tr><tr class=""><td>Austevoll Seafood ASA</td><td>AUSS.OL</td>
+<td>Oslo Børs</td><td>90.00</td><td>86.77</td><td>86.16</td>
+<td data-order="0.708">+0.71%</td><td data-order="20"><strong>20/80</strong></td><td>-0.36%</td><td>0.75×</td><td>+2.10%</td><td>ABOVE / CLOSE</td></tr><tr class=""><td>Bien Sparebank ASA</td><td>BIEN.OL</td>
+<td>Oslo Børs</td><td>143.00</td><td>145.16</td><td>148.26</td>
+<td data-order="-2.092">-2.09%</td><td data-order="20"><strong>20/80</strong></td><td>+0.37%</td><td>1.37×</td><td>-8.28%</td><td>BELOW</td></tr><tr class=""><td>ANDFJORD SALMON GROUP AS</td><td>ANDF.OL</td>
+<td>Growth/Oslo candidate</td><td>29.80</td><td>27.38</td><td>28.10</td>
+<td data-order="-2.58">-2.58%</td><td data-order="20"><strong>20/80</strong></td><td>-0.40%</td><td>2.17×</td><td>+3.20%</td><td>BELOW</td></tr><tr class=""><td>Hermana Holding ASA</td><td>HERMA.OL</td>
+<td>Oslo Børs</td><td>16.50</td><td>14.59</td><td>15.37</td>
+<td data-order="-5.043">-5.04%</td><td data-order="20"><strong>20/80</strong></td><td>-1.87%</td><td>5.37×</td><td>+4.81%</td><td>BELOW</td></tr><tr class=""><td>Arribatec Group ASA</td><td>ARR.OL</td>
+<td>Oslo Børs</td><td>5.86</td><td>5.23</td><td>5.64</td>
+<td data-order="-7.217">-7.22%</td><td data-order="20"><strong>20/80</strong></td><td>-2.68%</td><td>1.35×</td><td>+6.28%</td><td>BELOW</td></tr><tr class=""><td>ADS MARITIME HOLDING PLC</td><td>ADS.OL</td>
+<td>Growth/Oslo candidate</td><td>2.52</td><td>2.55</td><td>2.50</td>
+<td data-order="1.93">+1.93%</td><td data-order="18"><strong>18/80</strong></td><td>+0.45%</td><td>0.45×</td><td>-3.12%</td><td>ABOVE / CLOSE</td></tr><tr class=""><td>Lerøy Seafood Group ASA</td><td>LSG.OL</td>
+<td>Oslo Børs</td><td>43.68</td><td>43.80</td><td>43.00</td>
+<td data-order="1.858">+1.86%</td><td data-order="18"><strong>18/80</strong></td><td>-0.73%</td><td>1.28×</td><td>-4.12%</td><td>ABOVE / CLOSE</td></tr><tr class=""><td>BERGEN CARBON SOLUTIONS AS</td><td>BCS.OL</td>
+<td>Growth/Oslo candidate</td><td>5.48</td><td>6.13</td><td>5.50</td>
+<td data-order="11.415">+11.41%</td><td data-order="15"><strong>15/80</strong></td><td>+4.18%</td><td>0.94×</td><td>-18.57%</td><td>ABOVE</td></tr><tr class=""><td>NORDIC HALIBUT AS</td><td>NOHAL.OL</td>
+<td>Growth/Oslo candidate</td><td>25.00</td><td>26.68</td><td>25.54</td>
+<td data-order="4.432">+4.43%</td><td data-order="15"><strong>15/80</strong></td><td>+1.72%</td><td>0.14×</td><td>-16.27%</td><td>ABOVE</td></tr><tr class=""><td>Borgestad ASA</td><td>BOR.OL</td>
+<td>Oslo Børs</td><td>16.15</td><td>15.77</td><td>15.36</td>
+<td data-order="2.705">+2.71%</td><td data-order="15"><strong>15/80</strong></td><td>-0.05%</td><td>0.77×</td><td>-2.99%</td><td>ABOVE</td></tr><tr class=""><td>Circio Holding ASA</td><td>CRNA.OL</td>
+<td>Oslo Børs</td><td>9.03</td><td>9.54</td><td>9.42</td>
+<td data-order="1.274">+1.27%</td><td data-order="15"><strong>15/80</strong></td><td>+7.01%</td><td>0.81×</td><td>-24.06%</td><td>ABOVE / CLOSE</td></tr><tr class="near"><td>MELHUS SPAREBANK</td><td>MELG.OL</td>
+<td>Growth/Oslo candidate</td><td>185.20</td><td>186.43</td><td>186.51</td>
+<td data-order="-0.045">-0.04%</td><td data-order="15"><strong>15/80</strong></td><td>+0.10%</td><td>1.13×</td><td>-6.53%</td><td>APPROACHING</td></tr><tr class="near"><td>Odfjell Technology Ltd</td><td>OTL.OL</td>
+<td>Oslo Børs</td><td>64.40</td><td>60.67</td><td>60.77</td>
+<td data-order="-0.16">-0.16%</td><td data-order="15"><strong>15/80</strong></td><td>-0.17%</td><td>1.43×</td><td>+3.76%</td><td>APPROACHING</td></tr><tr class="near"><td>Panoro Energy ASA</td><td>PEN.OL</td>
+<td>Oslo Børs</td><td>29.55</td><td>29.34</td><td>29.47</td>
+<td data-order="-0.436">-0.44%</td><td data-order="15"><strong>15/80</strong></td><td>+1.33%</td><td>0.72×</td><td>-5.14%</td><td>APPROACHING</td></tr><tr class="near"><td>MPC Container Ships ASA</td><td>MPCC.OL</td>
+<td>Oslo Børs</td><td>23.72</td><td>24.09</td><td>24.25</td>
+<td data-order="-0.651">-0.65%</td><td data-order="15"><strong>15/80</strong></td><td>+0.91%</td><td>1.15×</td><td>-22.63%</td><td>APPROACHING</td></tr><tr class=""><td>S.D. Standard ETC Plc</td><td>SDSD.OL</td>
+<td>Oslo Børs</td><td>1.80</td><td>1.77</td><td>1.81</td>
+<td data-order="-2.259">-2.26%</td><td data-order="15"><strong>15/80</strong></td><td>-0.60%</td><td>2.65×</td><td>-2.70%</td><td>BELOW</td></tr><tr class=""><td>Norwegian Air Shuttle ASA</td><td>NAS.OL</td>
+<td>Oslo Børs</td><td>14.72</td><td>13.09</td><td>13.41</td>
+<td data-order="-2.422">-2.42%</td><td data-order="15"><strong>15/80</strong></td><td>-0.97%</td><td>0.80×</td><td>+16.05%</td><td>BELOW</td></tr><tr class=""><td>JÆREN SPAREBANK</td><td>JAREN.OL</td>
+<td>Growth/Oslo candidate</td><td>319.50</td><td>328.99</td><td>337.65</td>
+<td data-order="-2.566">-2.57%</td><td data-order="15"><strong>15/80</strong></td><td>-0.30%</td><td>9.32×</td><td>-11.85%</td><td>BELOW</td></tr><tr class=""><td>NORBIT ASA</td><td>NORBT.OL</td>
+<td>Oslo Børs</td><td>192.00</td><td>171.72</td><td>176.29</td>
+<td data-order="-2.593">-2.59%</td><td data-order="15"><strong>15/80</strong></td><td>-0.67%</td><td>0.84×</td><td>+16.51%</td><td>BELOW</td></tr><tr class=""><td>PPI Public Property Invest AB (publ)</td><td>PUBLI.OL</td>
+<td>Oslo Børs</td><td>18.90</td><td>17.62</td><td>18.18</td>
+<td data-order="-3.051">-3.05%</td><td data-order="15"><strong>15/80</strong></td><td>-1.74%</td><td>0.69×</td><td>+18.96%</td><td>BELOW</td></tr><tr class=""><td>ABG Sundal Collier Holding ASA</td><td>ABG.OL</td>
+<td>Oslo Børs</td><td>6.98</td><td>6.94</td><td>7.19</td>
+<td data-order="-3.429">-3.43%</td><td data-order="15"><strong>15/80</strong></td><td>-1.07%</td><td>1.78×</td><td>-9.94%</td><td>BELOW</td></tr><tr class=""><td>Selvaag Bolig ASA</td><td>SBO.OL</td>
+<td>Oslo Børs</td><td>31.05</td><td>31.00</td><td>32.37</td>
+<td data-order="-4.236">-4.24%</td><td data-order="15"><strong>15/80</strong></td><td>-1.11%</td><td>1.61×</td><td>-3.75%</td><td>BELOW</td></tr><tr class=""><td>Napatech A/S</td><td>NAPA.OL</td>
+<td>Oslo Børs</td><td>40.10</td><td>38.54</td><td>40.97</td>
+<td data-order="-5.912">-5.91%</td><td data-order="15"><strong>15/80</strong></td><td>+1.41%</td><td>0.67×</td><td>-19.13%</td><td>BELOW</td></tr><tr class=""><td>BW Offshore Limited</td><td>BWO.OL</td>
+<td>Oslo Børs</td><td>47.20</td><td>41.49</td><td>44.39</td>
+<td data-order="-6.528">-6.53%</td><td data-order="15"><strong>15/80</strong></td><td>-1.65%</td><td>0.91×</td><td>+12.48%</td><td>BELOW</td></tr><tr class=""><td>Capsol Technologies ASA</td><td>CAPSL.OL</td>
+<td>Oslo Børs</td><td>4.00</td><td>4.27</td><td>4.62</td>
+<td data-order="-7.63">-7.63%</td><td data-order="15"><strong>15/80</strong></td><td>-1.60%</td><td>1.54×</td><td>-16.47%</td><td>BELOW</td></tr><tr class=""><td>LYTIX BIOPHARMA ASA</td><td>LYTIX.OL</td>
+<td>Growth/Oslo candidate</td><td>9.12</td><td>8.35</td><td>9.04</td>
+<td data-order="-7.64">-7.64%</td><td data-order="15"><strong>15/80</strong></td><td>-1.21%</td><td>5.65×</td><td>-1.45%</td><td>BELOW</td></tr><tr class=""><td>Norske Skog</td><td>NSKOG.OL</td>
+<td>Oslo Børs</td><td>43.60</td><td>38.24</td><td>41.98</td>
+<td data-order="-8.898">-8.90%</td><td data-order="15"><strong>15/80</strong></td><td>+3.45%</td><td>0.63×</td><td>-12.39%</td><td>BELOW</td></tr><tr class=""><td>INIFY LABORATORIES AB</td><td>INIFY.OL</td>
+<td>Growth/Oslo candidate</td><td>5.15</td><td>5.33</td><td>5.86</td>
+<td data-order="-9.01">-9.01%</td><td data-order="15"><strong>15/80</strong></td><td>+2.35%</td><td>0.57×</td><td>-8.39%</td><td>BELOW</td></tr><tr class=""><td>Aqua Bio Technology ASA</td><td>ABTEC.OL</td>
+<td>Euronext Expand Oslo</td><td>4.13</td><td>4.49</td><td>4.94</td>
+<td data-order="-9.034">-9.03%</td><td data-order="15"><strong>15/80</strong></td><td>-6.17%</td><td>2.49×</td><td>-22.46%</td><td>BELOW</td></tr><tr class=""><td>Borr Drilling Limited</td><td>BORR.OL</td>
+<td>Oslo Børs</td><td>47.09</td><td>39.63</td><td>44.10</td>
+<td data-order="-10.13">-10.13%</td><td data-order="15"><strong>15/80</strong></td><td>-2.02%</td><td>0.74×</td><td>+17.75%</td><td>BELOW</td></tr><tr class=""><td>Nykode Therapeutics ASA</td><td>NYKD.OL</td>
+<td>Oslo Børs</td><td>2.84</td><td>2.89</td><td>3.25</td>
+<td data-order="-11.202">-11.20%</td><td data-order="15"><strong>15/80</strong></td><td>-1.47%</td><td>1.74×</td><td>-26.00%</td><td>BELOW</td></tr><tr class=""><td>ACE DIGITAL AS</td><td>ACED.OL</td>
+<td>Growth/Oslo candidate</td><td>0.32</td><td>0.36</td><td>0.43</td>
+<td data-order="-15.364">-15.36%</td><td data-order="15"><strong>15/80</strong></td><td>-2.89%</td><td>1.67×</td><td>-21.35%</td><td>BELOW</td></tr><tr class=""><td>ARCTIC FISH HOLDING AS</td><td>AFISH.OL</td>
+<td>Growth/Oslo candidate</td><td>19.20</td><td>21.72</td><td>26.62</td>
+<td data-order="-18.422">-18.42%</td><td data-order="15"><strong>15/80</strong></td><td>-2.23%</td><td>2.86×</td><td>-32.83%</td><td>BELOW</td></tr><tr class=""><td>Photocure ASA</td><td>PHO.OL</td>
+<td>Oslo Børs</td><td>46.00</td><td>44.13</td><td>54.67</td>
+<td data-order="-19.274">-19.27%</td><td data-order="15"><strong>15/80</strong></td><td>-3.64%</td><td>2.00×</td><td>-14.10%</td><td>BELOW</td></tr><tr class=""><td>ICELANDIC SALMON</td><td>ISLAX.OL</td>
+<td>Growth/Oslo candidate</td><td>45.00</td><td>49.16</td><td>61.71</td>
+<td data-order="-20.332">-20.33%</td><td data-order="15"><strong>15/80</strong></td><td>-3.69%</td><td>2.59×</td><td>-24.48%</td><td>BELOW</td></tr><tr class=""><td>Eqva ASA</td><td>EQVA.OL</td>
+<td>Oslo Børs</td><td>2.24</td><td>2.31</td><td>2.91</td>
+<td data-order="-20.758">-20.76%</td><td data-order="15"><strong>15/80</strong></td><td>-3.02%</td><td>1.92×</td><td>-26.12%</td><td>BELOW</td></tr><tr class=""><td>Elliptic Laboratories ASA</td><td>ELABS.OL</td>
+<td>Oslo Børs</td><td>1.70</td><td>2.21</td><td>2.79</td>
+<td data-order="-20.773">-20.77%</td><td data-order="15"><strong>15/80</strong></td><td>-7.79%</td><td>1.98×</td><td>-54.20%</td><td>BELOW</td></tr><tr class=""><td>Ensurge Micropower ASA</td><td>ENSU.OL</td>
+<td>Oslo Børs</td><td>0.40</td><td>0.46</td><td>0.59</td>
+<td data-order="-21.798">-21.80%</td><td data-order="15"><strong>15/80</strong></td><td>-5.44%</td><td>4.22×</td><td>-34.58%</td><td>BELOW</td></tr><tr class=""><td>GREEN MINERALS AS</td><td>GEM.OL</td>
+<td>Growth/Oslo candidate</td><td>0.84</td><td>0.93</td><td>1.20</td>
+<td data-order="-22.385">-22.39%</td><td data-order="15"><strong>15/80</strong></td><td>-3.98%</td><td>2.23×</td><td>-35.56%</td><td>BELOW</td></tr><tr class=""><td>Appear ASA</td><td>APR.OL</td>
+<td>Oslo Børs</td><td>40.80</td><td>36.73</td><td>50.76</td>
+<td data-order="-27.625">-27.62%</td><td data-order="15"><strong>15/80</strong></td><td>-4.76%</td><td>0.98×</td><td>+17.34%</td><td>BELOW</td></tr><tr class=""><td>Cavendish Hydrogen ASA</td><td>CAVEN.OL</td>
+<td>Oslo Børs</td><td>3.56</td><td>4.30</td><td>6.02</td>
+<td data-order="-28.479">-28.48%</td><td data-order="15"><strong>15/80</strong></td><td>-5.02%</td><td>2.21×</td><td>-38.51%</td><td>BELOW</td></tr><tr class=""><td>CYVIZ AS</td><td>CYVIZ.OL</td>
+<td>Growth/Oslo candidate</td><td>13.05</td><td>16.47</td><td>24.26</td>
+<td data-order="-32.113">-32.11%</td><td data-order="15"><strong>15/80</strong></td><td>-9.55%</td><td>1.68×</td><td>-45.69%</td><td>BELOW</td></tr><tr class=""><td>AHTS Group Ltd.</td><td>AHTS.OL</td>
+<td>Oslo Børs</td><td>3.50</td><td>14.98</td><td>23.66</td>
+<td data-order="-36.673">-36.67%</td><td data-order="15"><strong>15/80</strong></td><td>-30.36%</td><td>4.89×</td><td>-46.30%</td><td>BELOW</td></tr><tr class=""><td>GIGANTE SALMON AS</td><td>GIGA.OL</td>
+<td>Growth/Oslo candidate</td><td>2.25</td><td>3.79</td><td>6.16</td>
+<td data-order="-38.413">-38.41%</td><td data-order="15"><strong>15/80</strong></td><td>-7.75%</td><td>2.79×</td><td>-61.61%</td><td>BELOW</td></tr><tr class=""><td>KALDVIK AS</td><td>KLDVK.OL</td>
+<td>Growth/Oslo candidate</td><td>1.06</td><td>2.20</td><td>4.09</td>
+<td data-order="-46.151">-46.15%</td><td data-order="15"><strong>15/80</strong></td><td>-8.41%</td><td>3.18×</td><td>-84.97%</td><td>BELOW</td></tr><tr class=""><td>5th Planet Games A/S</td><td>5PG.OL</td>
+<td>Euronext Expand Oslo</td><td>0.46</td><td>0.67</td><td>1.29</td>
+<td data-order="-48.063">-48.06%</td><td data-order="15"><strong>15/80</strong></td><td>-3.61%</td><td>2.02×</td><td>-69.94%</td><td>BELOW</td></tr><tr class=""><td>ENERGEIA AS</td><td>ENERG.OL</td>
+<td>Growth/Oslo candidate</td><td>7.00</td><td>7.68</td><td>7.59</td>
+<td data-order="1.196">+1.20%</td><td data-order="10"><strong>10/80</strong></td><td>+0.15%</td><td>0.08×</td><td>-12.22%</td><td>ABOVE / CLOSE</td></tr><tr class="near"><td>Otello Corporation ASA</td><td>OTEC.OL</td>
+<td>Oslo Børs</td><td>17.66</td><td>18.04</td><td>18.13</td>
+<td data-order="-0.5">-0.50%</td><td data-order="10"><strong>10/80</strong></td><td>+0.19%</td><td>0.57×</td><td>-12.80%</td><td>APPROACHING</td></tr><tr class="near"><td>Aker BP ASA</td><td>AKRBP.OL</td>
+<td>Oslo Børs</td><td>321.20</td><td>328.06</td><td>330.17</td>
+<td data-order="-0.639">-0.64%</td><td data-order="10"><strong>10/80</strong></td><td>+0.98%</td><td>0.75×</td><td>-9.61%</td><td>APPROACHING</td></tr><tr class="near"><td>HAUGESUND SPAREBANK</td><td>HGSB.OL</td>
+<td>Growth/Oslo candidate</td><td>157.80</td><td>156.66</td><td>158.76</td>
+<td data-order="-1.324">-1.32%</td><td data-order="10"><strong>10/80</strong></td><td>+0.15%</td><td>0.22×</td><td>-7.53%</td><td>APPROACHING</td></tr><tr class=""><td>Telenor ASA</td><td>TEL.OL</td>
+<td>Oslo Børs</td><td>138.60</td><td>133.58</td><td>137.02</td>
+<td data-order="-2.504">-2.50%</td><td data-order="10"><strong>10/80</strong></td><td>-1.85%</td><td>0.81×</td><td>+6.77%</td><td>BELOW</td></tr><tr class=""><td>Vow ASA</td><td>VOW.OL</td>
+<td>Oslo Børs</td><td>2.23</td><td>2.36</td><td>2.42</td>
+<td data-order="-2.621">-2.62%</td><td data-order="10"><strong>10/80</strong></td><td>-2.54%</td><td>1.38×</td><td>-33.92%</td><td>BELOW</td></tr><tr class=""><td>Vend Marketplaces ASA</td><td>VEND.OL</td>
+<td>Oslo Børs</td><td>235.20</td><td>227.35</td><td>236.31</td>
+<td data-order="-3.793">-3.79%</td><td data-order="10"><strong>10/80</strong></td><td>-0.40%</td><td>0.58×</td><td>+5.60%</td><td>BELOW</td></tr><tr class=""><td>Aqualis ASA</td><td>AQUA.OL</td>
+<td>Oslo Børs</td><td>7.98</td><td>8.37</td><td>8.77</td>
+<td data-order="-4.499">-4.50%</td><td data-order="10"><strong>10/80</strong></td><td>-1.19%</td><td>1.48×</td><td>-10.19%</td><td>BELOW</td></tr><tr class=""><td>Constellation Oil Services Holding S.A.</td><td>COSH.OL</td>
+<td>Oslo Børs</td><td>118.00</td><td>122.05</td><td>130.98</td>
+<td data-order="-6.816">-6.82%</td><td data-order="10"><strong>10/80</strong></td><td>-0.73%</td><td>1.47×</td><td>-16.30%</td><td>BELOW</td></tr><tr class=""><td>Tomra Systems ASA</td><td>TOM.OL</td>
+<td>Oslo Børs</td><td>86.50</td><td>88.70</td><td>98.00</td>
+<td data-order="-9.49">-9.49%</td><td data-order="10"><strong>10/80</strong></td><td>-3.18%</td><td>1.27×</td><td>-11.12%</td><td>BELOW</td></tr><tr class=""><td>SED Energy Holdings Plc</td><td>ENH.OL</td>
+<td>Oslo Børs</td><td>6.88</td><td>6.36</td><td>7.02</td>
+<td data-order="-9.497">-9.50%</td><td data-order="10"><strong>10/80</strong></td><td>-2.12%</td><td>0.72×</td><td>+8.66%</td><td>BELOW</td></tr><tr class=""><td>Aker Solutions ASA</td><td>AKSO.OL</td>
+<td>Oslo Børs</td><td>38.96</td><td>36.72</td><td>40.63</td>
+<td data-order="-9.646">-9.65%</td><td data-order="10"><strong>10/80</strong></td><td>+0.93%</td><td>0.78×</td><td>-10.35%</td><td>BELOW</td></tr><tr class=""><td>AYFIE INTERNATIONAL AS</td><td>AIX.OL</td>
+<td>Growth/Oslo candidate</td><td>2.70</td><td>3.06</td><td>3.41</td>
+<td data-order="-10.008">-10.01%</td><td data-order="10"><strong>10/80</strong></td><td>-4.24%</td><td>1.28×</td><td>-22.99%</td><td>BELOW</td></tr><tr class=""><td>Aker ASA</td><td>AKER.OL</td>
+<td>Oslo Børs</td><td>1034.00</td><td>1063.72</td><td>1188.20</td>
+<td data-order="-10.477">-10.48%</td><td data-order="10"><strong>10/80</strong></td><td>+0.94%</td><td>0.75×</td><td>-28.58%</td><td>BELOW</td></tr><tr class=""><td>NORWEGIAN BLOCK EXCHANGE AS</td><td>NBX.OL</td>
+<td>Growth/Oslo candidate</td><td>0.36</td><td>0.47</td><td>0.53</td>
+<td data-order="-10.933">-10.93%</td><td data-order="10"><strong>10/80</strong></td><td>+0.85%</td><td>0.50×</td><td>-39.88%</td><td>BELOW</td></tr><tr class=""><td>MPC ENERGY SOLUTIONS N.V.</td><td>MPCES.OL</td>
+<td>Growth/Oslo candidate</td><td>1.50</td><td>1.60</td><td>1.85</td>
+<td data-order="-13.509">-13.51%</td><td data-order="10"><strong>10/80</strong></td><td>-2.05%</td><td>1.40×</td><td>-27.43%</td><td>BELOW</td></tr><tr class=""><td>ARCTIC BIOSCIENCE AS</td><td>ABS.OL</td>
+<td>Growth/Oslo candidate</td><td>2.00</td><td>2.41</td><td>2.90</td>
+<td data-order="-17.034">-17.03%</td><td data-order="10"><strong>10/80</strong></td><td>-3.27%</td><td>1.33×</td><td>-28.63%</td><td>BELOW</td></tr><tr class=""><td>Nordic Financials ASA</td><td>NOFIN.OL</td>
+<td>Euronext Expand Oslo</td><td>1.16</td><td>1.22</td><td>1.56</td>
+<td data-order="-21.867">-21.87%</td><td data-order="10"><strong>10/80</strong></td><td>-3.68%</td><td>1.42×</td><td>-18.34%</td><td>BELOW</td></tr><tr class=""><td>Norsk Hydro ASA</td><td>NHY.OL</td>
+<td>Oslo Børs</td><td>65.98</td><td>66.92</td><td>87.25</td>
+<td data-order="-23.296">-23.30%</td><td data-order="10"><strong>10/80</strong></td><td>-2.30%</td><td>1.23×</td><td>-25.72%</td><td>BELOW</td></tr><tr class=""><td>Dellia Group ASA</td><td>DELIA.OL</td>
+<td>Oslo Børs</td><td>16.48</td><td>16.96</td><td>28.12</td>
+<td data-order="-39.688">-39.69%</td><td data-order="10"><strong>10/80</strong></td><td>-11.42%</td><td>1.37×</td><td>-21.56%</td><td>BELOW</td></tr><tr class=""><td>GULF KEYSTONE PETROLEUM LTD</td><td>GKP.OL</td>
+<td>Growth/Oslo candidate</td><td>24.75</td><td>24.90</td><td>24.22</td>
+<td data-order="2.818">+2.82%</td><td data-order="8"><strong>8/80</strong></td><td>+0.00%</td><td>0.60×</td><td>-6.95%</td><td>ABOVE</td></tr><tr class="near"><td>Norconsult ASA</td><td>NORCO.OL</td>
+<td>Oslo Børs</td><td>38.95</td><td>37.00</td><td>37.37</td>
+<td data-order="-0.985">-0.98%</td><td data-order="5"><strong>5/80</strong></td><td>-0.16%</td><td>1.16×</td><td>-1.13%</td><td>APPROACHING</td></tr><tr class=""><td>Entra ASA</td><td>ENTRA.OL</td>
+<td>Oslo Børs</td><td>106.60</td><td>100.43</td><td>102.67</td>
+<td data-order="-2.181">-2.18%</td><td data-order="5"><strong>5/80</strong></td><td>-0.70%</td><td>0.92×</td><td>+3.55%</td><td>BELOW</td></tr><tr class=""><td>Bakkafrost P/f</td><td>BAKKA.OL</td>
+<td>Oslo Børs</td><td>412.20</td><td>427.19</td><td>439.45</td>
+<td data-order="-2.789">-2.79%</td><td data-order="5"><strong>5/80</strong></td><td>-0.82%</td><td>1.18×</td><td>-11.45%</td><td>BELOW</td></tr><tr class=""><td>Europris ASA</td><td>EPR.OL</td>
+<td>Oslo Børs</td><td>85.00</td><td>83.71</td><td>86.52</td>
+<td data-order="-3.245">-3.25%</td><td data-order="5"><strong>5/80</strong></td><td>-0.18%</td><td>1.01×</td><td>-1.90%</td><td>BELOW</td></tr><tr class=""><td>North Energy ASA</td><td>NORTH.OL</td>
+<td>Euronext Expand Oslo</td><td>2.25</td><td>2.36</td><td>2.45</td>
+<td data-order="-3.848">-3.85%</td><td data-order="5"><strong>5/80</strong></td><td>-0.63%</td><td>1.00×</td><td>-19.02%</td><td>BELOW</td></tr><tr class=""><td>Webstep ASA</td><td>WSTEP.OL</td>
+<td>Oslo Børs</td><td>11.60</td><td>11.72</td><td>13.89</td>
+<td data-order="-15.579">-15.58%</td><td data-order="5"><strong>5/80</strong></td><td>-3.35%</td><td>1.07×</td><td>-14.22%</td><td>BELOW</td></tr><tr class=""><td>Hofseth BioCare ASA</td><td>HBC.OL</td>
+<td>Oslo Børs</td><td>0.86</td><td>1.06</td><td>1.27</td>
+<td data-order="-16.734">-16.73%</td><td data-order="5"><strong>5/80</strong></td><td>-3.27%</td><td>1.15×</td><td>-40.56%</td><td>BELOW</td></tr><tr class=""><td>Thor Medical ASA</td><td>TRMED.OL</td>
+<td>Oslo Børs</td><td>3.40</td><td>3.66</td><td>4.49</td>
+<td data-order="-18.49">-18.49%</td><td data-order="5"><strong>5/80</strong></td><td>-2.63%</td><td>1.19×</td><td>-29.38%</td><td>BELOW</td></tr><tr class=""><td>THE KINGFISH COMPANY</td><td>KING.OL</td>
+<td>Growth/Oslo candidate</td><td>0.71</td><td>0.75</td><td>1.11</td>
+<td data-order="-32.265">-32.27%</td><td data-order="5"><strong>5/80</strong></td><td>-19.67%</td><td>0.30×</td><td>+4.52%</td><td>BELOW</td></tr><tr class=""><td>Salmon Evolution ASA</td><td>SALME.OL</td>
+<td>Oslo Børs</td><td>2.39</td><td>2.44</td><td>3.68</td>
+<td data-order="-33.739">-33.74%</td><td data-order="5"><strong>5/80</strong></td><td>-5.82%</td><td>1.01×</td><td>-34.32%</td><td>BELOW</td></tr><tr class=""><td>Hexagon Purus ASA</td><td>HPUR.OL</td>
+<td>Oslo Børs</td><td>1.93</td><td>3.33</td><td>8.25</td>
+<td data-order="-59.567">-59.57%</td><td data-order="5"><strong>5/80</strong></td><td>-9.44%</td><td>1.18×</td><td>-60.67%</td><td>BELOW</td></tr><tr class=""><td>INDUCT</td><td>INDCT.OL</td>
+<td>Growth/Oslo candidate</td><td>0.42</td><td>0.49</td><td>1.29</td>
+<td data-order="-62.413">-62.41%</td><td data-order="5"><strong>5/80</strong></td><td>-20.60%</td><td>1.17×</td><td>-35.12%</td><td>BELOW</td></tr><tr class=""><td>DESERT CONTROL AS</td><td>DSRT.OL</td>
+<td>Growth/Oslo candidate</td><td>0.30</td><td>0.23</td><td>0.67</td>
+<td data-order="-65.017">-65.02%</td><td data-order="5"><strong>5/80</strong></td><td>-16.68%</td><td>1.13×</td><td>-24.51%</td><td>BELOW</td></tr><tr class=""><td>Lifecare ASA</td><td>LIFE.OL</td>
+<td>Oslo Børs</td><td>0.28</td><td>0.36</td><td>0.35</td>
+<td data-order="2.219">+2.22%</td><td data-order="0"><strong>0/80</strong></td><td>-3.24%</td><td>0.45×</td><td>-56.43%</td><td>ABOVE</td></tr><tr class=""><td>NORDHEALTH AS A-AKSJER</td><td>NORDH.OL</td>
+<td>Growth/Oslo candidate</td><td>24.20</td><td>25.36</td><td>25.20</td>
+<td data-order="0.635">+0.64%</td><td data-order="0"><strong>0/80</strong></td><td>-1.89%</td><td>0.16×</td><td>-7.98%</td><td>ABOVE / CLOSE</td></tr><tr class="near"><td>NIDAROS SPAREBANK</td><td>NISB.OL</td>
+<td>Growth/Oslo candidate</td><td>97.96</td><td>103.26</td><td>104.24</td>
+<td data-order="-0.937">-0.94%</td><td data-order="0"><strong>0/80</strong></td><td>-0.05%</td><td>0.20×</td><td>-10.93%</td><td>APPROACHING</td></tr><tr class="near"><td>Scana ASA</td><td>SCANA.OL</td>
+<td>Oslo Børs</td><td>1.43</td><td>1.42</td><td>1.44</td>
+<td data-order="-1.611">-1.61%</td><td data-order="0"><strong>0/80</strong></td><td>-0.77%</td><td>0.14×</td><td>-9.92%</td><td>APPROACHING</td></tr><tr class=""><td>FLEKKEFJORD SPAREBANK</td><td>FFSB.OL</td>
+<td>Growth/Oslo candidate</td><td>114.70</td><td>113.90</td><td>116.49</td>
+<td data-order="-2.224">-2.22%</td><td data-order="0"><strong>0/80</strong></td><td>-0.26%</td><td>0.63×</td><td>-5.82%</td><td>BELOW</td></tr><tr class=""><td>Gyldendal ASA</td><td>GYL.OL</td>
+<td>Oslo Børs</td><td>410.00</td><td>408.24</td><td>423.35</td>
+<td data-order="-3.568">-3.57%</td><td data-order="0"><strong>0/80</strong></td><td>-1.14%</td><td>0.34×</td><td>-12.37%</td><td>BELOW</td></tr><tr class=""><td>RomReal Ltd.</td><td>ROM.OL</td>
+<td>Euronext Expand Oslo</td><td>2.58</td><td>2.56</td><td>2.68</td>
+<td data-order="-4.484">-4.48%</td><td data-order="0"><strong>0/80</strong></td><td>-0.58%</td><td>0.03×</td><td>-10.00%</td><td>BELOW</td></tr><tr class=""><td>Vistin Pharma ASA</td><td>VISTN.OL</td>
+<td>Oslo Børs</td><td>18.85</td><td>18.41</td><td>19.31</td>
+<td data-order="-4.678">-4.68%</td><td data-order="0"><strong>0/80</strong></td><td>-0.78%</td><td>0.65×</td><td>-0.87%</td><td>BELOW</td></tr><tr class=""><td>KRAFT BANK ASA</td><td>KRAB.OL</td>
+<td>Growth/Oslo candidate</td><td>12.10</td><td>12.22</td><td>12.93</td>
+<td data-order="-5.459">-5.46%</td><td data-order="0"><strong>0/80</strong></td><td>-0.75%</td><td>0.92×</td><td>-11.02%</td><td>BELOW</td></tr><tr class=""><td>Itera ASA</td><td>ITERA.OL</td>
+<td>Oslo Børs</td><td>5.72</td><td>5.80</td><td>6.18</td>
+<td data-order="-6.087">-6.09%</td><td data-order="0"><strong>0/80</strong></td><td>-1.72%</td><td>0.96×</td><td>-5.21%</td><td>BELOW</td></tr><tr class=""><td>GRONG SPAREBANK</td><td>GRONG.OL</td>
+<td>Growth/Oslo candidate</td><td>174.98</td><td>173.58</td><td>185.29</td>
+<td data-order="-6.321">-6.32%</td><td data-order="0"><strong>0/80</strong></td><td>-0.18%</td><td>0.12×</td><td>-8.88%</td><td>BELOW</td></tr><tr class=""><td>Komplett ASA</td><td>KOMPL.OL</td>
+<td>Oslo Børs</td><td>6.60</td><td>6.66</td><td>7.12</td>
+<td data-order="-6.401">-6.40%</td><td data-order="0"><strong>0/80</strong></td><td>-5.63%</td><td>0.42×</td><td>-11.54%</td><td>BELOW</td></tr><tr class=""><td>Kitron ASA</td><td>KIT.OL</td>
+<td>Oslo Børs</td><td>95.60</td><td>90.64</td><td>96.84</td>
+<td data-order="-6.407">-6.41%</td><td data-order="0"><strong>0/80</strong></td><td>-0.97%</td><td>0.98×</td><td>-8.05%</td><td>BELOW</td></tr><tr class=""><td>Questerre Energy Corporation</td><td>QEC.OL</td>
+<td>Oslo Børs</td><td>1.56</td><td>1.75</td><td>1.87</td>
+<td data-order="-6.56">-6.56%</td><td data-order="0"><strong>0/80</strong></td><td>-1.24%</td><td>0.56×</td><td>-30.82%</td><td>BELOW</td></tr><tr class=""><td>Reach Subsea ASA</td><td>REACH.OL</td>
+<td>Oslo Børs</td><td>5.37</td><td>5.38</td><td>5.83</td>
+<td data-order="-7.734">-7.73%</td><td data-order="0"><strong>0/80</strong></td><td>-2.30%</td><td>0.89×</td><td>-23.19%</td><td>BELOW</td></tr><tr class=""><td>Multiconsult ASA</td><td>MULTI.OL</td>
+<td>Oslo Børs</td><td>137.00</td><td>133.72</td><td>146.18</td>
+<td data-order="-8.52">-8.52%</td><td data-order="0"><strong>0/80</strong></td><td>-1.26%</td><td>0.36×</td><td>-9.48%</td><td>BELOW</td></tr><tr class=""><td>BEVEST ASA</td><td>BINT.OL</td>
+<td>Oslo Børs</td><td>19.65</td><td>20.41</td><td>22.85</td>
+<td data-order="-10.687">-10.69%</td><td data-order="0"><strong>0/80</strong></td><td>-2.60%</td><td>0.79×</td><td>-16.24%</td><td>BELOW</td></tr><tr class=""><td>LUMI EDUCATION GROUP AS</td><td>LUMI.OL</td>
+<td>Growth/Oslo candidate</td><td>15.50</td><td>15.86</td><td>18.00</td>
+<td data-order="-11.89">-11.89%</td><td data-order="0"><strong>0/80</strong></td><td>-1.86%</td><td>0.09×</td><td>-19.45%</td><td>BELOW</td></tr><tr class=""><td>Scatec ASA</td><td>SCATC.OL</td>
+<td>Oslo Børs</td><td>93.05</td><td>88.13</td><td>100.24</td>
+<td data-order="-12.081">-12.08%</td><td data-order="0"><strong>0/80</strong></td><td>-2.57%</td><td>0.61×</td><td>-11.57%</td><td>BELOW</td></tr><tr class=""><td>HAVILA KYSTRUTEN AS</td><td>HKY.OL</td>
+<td>Growth/Oslo candidate</td><td>44.00</td><td>44.87</td><td>51.17</td>
+<td data-order="-12.309">-12.31%</td><td data-order="0"><strong>0/80</strong></td><td>-1.98%</td><td>0.83×</td><td>-15.76%</td><td>BELOW</td></tr><tr class=""><td>Yara International ASA</td><td>YAR.OL</td>
+<td>Oslo Børs</td><td>402.70</td><td>393.59</td><td>449.79</td>
+<td data-order="-12.494">-12.49%</td><td data-order="0"><strong>0/80</strong></td><td>-1.60%</td><td>0.98×</td><td>-10.13%</td><td>BELOW</td></tr><tr class=""><td>Northern Ocean Ltd.</td><td>NOL.OL</td>
+<td>Oslo Børs</td><td>6.84</td><td>6.62</td><td>7.57</td>
+<td data-order="-12.591">-12.59%</td><td data-order="0"><strong>0/80</strong></td><td>-3.30%</td><td>0.05×</td><td>-12.37%</td><td>BELOW</td></tr><tr class=""><td>HSPG.OL,0P0000EEEH,0</td><td>HSPG.OL</td>
+<td>Growth/Oslo candidate</td><td>115.00</td><td>121.27</td><td>139.00</td>
+<td data-order="-12.751">-12.75%</td><td data-order="0"><strong>0/80</strong></td><td>-2.30%</td><td>0.93×</td><td>-12.81%</td><td>BELOW</td></tr><tr class=""><td>Magnora ASA</td><td>MGN.OL</td>
+<td>Oslo Børs</td><td>21.20</td><td>19.98</td><td>23.27</td>
+<td data-order="-14.12">-14.12%</td><td data-order="0"><strong>0/80</strong></td><td>-0.14%</td><td>0.46×</td><td>-6.72%</td><td>BELOW</td></tr><tr class=""><td>Axactor ASA</td><td>ACR.OL</td>
+<td>Oslo Børs</td><td>4.75</td><td>4.29</td><td>5.01</td>
+<td data-order="-14.242">-14.24%</td><td data-order="0"><strong>0/80</strong></td><td>-5.53%</td><td>0.56×</td><td>-4.92%</td><td>BELOW</td></tr><tr class=""><td>HAV GROUP ASA</td><td>HAV.OL</td>
+<td>Growth/Oslo candidate</td><td>10.65</td><td>10.35</td><td>12.12</td>
+<td data-order="-14.638">-14.64%</td><td data-order="0"><strong>0/80</strong></td><td>-0.12%</td><td>0.34×</td><td>-15.30%</td><td>BELOW</td></tr><tr class=""><td>Observe Medical ASA</td><td>OBSRV.OL</td>
+<td>Euronext Expand Oslo</td><td>0.87</td><td>0.84</td><td>0.99</td>
+<td data-order="-14.802">-14.80%</td><td data-order="0"><strong>0/80</strong></td><td>-0.47%</td><td>0.27×</td><td>-10.98%</td><td>BELOW</td></tr><tr class=""><td>NEL ASA</td><td>NEL.OL</td>
+<td>Oslo Børs</td><td>1.77</td><td>1.89</td><td>2.25</td>
+<td data-order="-16.234">-16.23%</td><td data-order="0"><strong>0/80</strong></td><td>-0.93%</td><td>0.87×</td><td>-20.96%</td><td>BELOW</td></tr><tr class=""><td>Zelluna ASA</td><td>ZLNA.OL</td>
+<td>Oslo Børs</td><td>15.20</td><td>16.59</td><td>20.08</td>
+<td data-order="-17.365">-17.36%</td><td data-order="0"><strong>0/80</strong></td><td>-0.11%</td><td>0.89×</td><td>-29.17%</td><td>BELOW</td></tr><tr class=""><td>Pareto Bank ASA</td><td>PARB.OL</td>
+<td>Oslo Børs</td><td>50.40</td><td>48.94</td><td>61.10</td>
+<td data-order="-19.901">-19.90%</td><td data-order="0"><strong>0/80</strong></td><td>-4.45%</td><td>0.82×</td><td>-12.22%</td><td>BELOW</td></tr><tr class=""><td>Envipco Holding N.V.</td><td>ENVIP.OL</td>
+<td>Oslo Børs</td><td>31.65</td><td>33.27</td><td>41.60</td>
+<td data-order="-20.023">-20.02%</td><td data-order="0"><strong>0/80</strong></td><td>-4.36%</td><td>0.65×</td><td>-25.83%</td><td>BELOW</td></tr><tr class=""><td>Grieg Seafood ASA</td><td>GSF.OL</td>
+<td>Oslo Børs</td><td>21.04</td><td>22.00</td><td>28.22</td>
+<td data-order="-22.046">-22.05%</td><td data-order="0"><strong>0/80</strong></td><td>-5.18%</td><td>0.91×</td><td>-23.94%</td><td>BELOW</td></tr><tr class=""><td>Archer Limited</td><td>ARCH.OL</td>
+<td>Oslo Børs</td><td>17.02</td><td>17.41</td><td>22.49</td>
+<td data-order="-22.601">-22.60%</td><td data-order="0"><strong>0/80</strong></td><td>-3.11%</td><td>0.71×</td><td>-27.48%</td><td>BELOW</td></tr><tr class=""><td>Agilyx ASA</td><td>AGLX.OL</td>
+<td>Oslo Børs</td><td>13.50</td><td>13.10</td><td>17.16</td>
+<td data-order="-23.614">-23.61%</td><td data-order="0"><strong>0/80</strong></td><td>-0.34%</td><td>0.75×</td><td>-22.22%</td><td>BELOW</td></tr><tr class=""><td>Otovo ASA</td><td>OTOVO.OL</td>
+<td>Oslo Børs</td><td>6.64</td><td>7.65</td><td>10.12</td>
+<td data-order="-24.44">-24.44%</td><td data-order="0"><strong>0/80</strong></td><td>-5.34%</td><td>0.51×</td><td>-38.35%</td><td>BELOW</td></tr><tr class=""><td>BARRAMUNDI GROUP LTD.</td><td>BARRA.OL</td>
+<td>Growth/Oslo candidate</td><td>0.39</td><td>0.45</td><td>0.61</td>
+<td data-order="-27.206">-27.21%</td><td data-order="0"><strong>0/80</strong></td><td>-8.81%</td><td>0.50×</td><td>-25.47%</td><td>BELOW</td></tr><tr class=""><td>Navamedic ASA</td><td>NAVA.OL</td>
+<td>Oslo Børs</td><td>10.50</td><td>10.92</td><td>15.23</td>
+<td data-order="-28.293">-28.29%</td><td data-order="0"><strong>0/80</strong></td><td>-6.39%</td><td>0.34×</td><td>-29.19%</td><td>BELOW</td></tr><tr class=""><td>Interoil Exploration and Production ASA</td><td>IOX.OL</td>
+<td>Oslo Børs</td><td>1.53</td><td>1.93</td><td>2.83</td>
+<td data-order="-31.905">-31.91%</td><td data-order="0"><strong>0/80</strong></td><td>-3.79%</td><td>0.43×</td><td>-45.32%</td><td>BELOW</td></tr><tr class=""><td>EAM SOLAR AS</td><td>EAM.OL</td>
+<td>Growth/Oslo candidate</td><td>0.65</td><td>0.63</td><td>1.05</td>
+<td data-order="-39.741">-39.74%</td><td data-order="0"><strong>0/80</strong></td><td>-5.85%</td><td>0.69×</td><td>-17.51%</td><td>BELOW</td></tr><tr class=""><td>HUDDLY AS</td><td>HDLY.OL</td>
+<td>Growth/Oslo candidate</td><td>10.40</td><td>13.29</td><td>24.03</td>
+<td data-order="-44.684">-44.68%</td><td data-order="0"><strong>0/80</strong></td><td>-4.69%</td><td>0.34×</td><td>-60.34%</td><td>BELOW</td></tr><tr class=""><td>Nordic Mining ASA</td><td>NOM.OL</td>
+<td>Oslo Børs</td><td>0.30</td><td>0.43</td><td>5.04</td>
+<td data-order="-91.538">-91.54%</td><td data-order="0"><strong>0/80</strong></td><td>-17.65%</td><td>0.59×</td><td>-71.85%</td><td>BELOW</td></tr></tbody></table>
+<script>
+function filterTable(){let q=document.getElementById('q').value.toLowerCase();document.querySelectorAll('#stocks tbody tr').forEach(r=>r.style.display=r.innerText.toLowerCase().includes(q)?'':'none')}
+document.querySelectorAll('th').forEach((th,i)=>th.onclick=()=>{let tb=th.closest('table').tBodies[0],rs=[...tb.rows],asc=th.dataset.asc!=='1';rs.sort((a,b)=>{let x=a.cells[i].dataset.order??a.cells[i].innerText,y=b.cells[i].dataset.order??b.cells[i].innerText;let nx=parseFloat(x),ny=parseFloat(y);return (!isNaN(nx)&&!isNaN(ny)?nx-ny:x.localeCompare(y))*(asc?1:-1)});rs.forEach(r=>tb.appendChild(r));th.dataset.asc=asc?'1':'0'})
+</script></body></html>

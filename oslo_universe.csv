@@ -1,0 +1,232 @@
+company,ticker,market,source,date,close,sma50,sma200,distance_pct,technical_score,sma200_slope20_pct,volume_ratio,relative_strength_3m_pct,cross_pts,slope_pts,structure_pts,volume_pts,relative_pts,status
+Tekna Holding ASA,TEKNA.OL,Oslo Børs,Euronext official,2026-12-30,9.7,7.1464,5.3077,34.641,60,9.55,3.2,49.89,0,15,15,15,15,ABOVE
+IDEX Biometrics ASA,IDEX.OL,Oslo Børs,Euronext official,2026-12-30,12.25,10.171,8.6135,18.083,60,6.52,4.42,117.98,0,15,15,15,15,ABOVE
+Klaveness Combination Carriers ASA,KCC.OL,Oslo Børs,Euronext official,2026-12-30,119.4,108.807,98.2702,10.722,60,2.62,4.49,11.64,0,15,15,15,15,ABOVE
+AF Gruppen ASA,AFG.OL,Oslo Børs,Euronext official,2026-12-30,231.5,204.4964,186.5633,9.612,60,2.45,1.51,14.95,0,15,15,15,15,ABOVE
+Integrated Wind Solutions ASA,IWS.OL,Oslo Børs,Euronext official,2026-12-30,77.0,63.3647,58.3085,8.671,60,2.05,1.92,26.56,0,15,15,15,15,ABOVE
+Gentian Diagnostics ASA,GENT.OL,Oslo Børs,Euronext official,2026-12-30,47.8,41.154,39.3061,4.701,60,1.07,9.52,23.98,0,15,15,15,15,ABOVE
+Moreld ASA,MORLD.OL,Oslo Børs,Euronext official,2026-12-30,32.45,27.4523,21.7789,26.05,55,7.44,1.38,39.19,0,15,15,10,15,ABOVE
+Nekkar ASA,NKR.OL,Oslo Børs,Euronext official,2026-12-30,24.1,20.027,15.911,25.869,55,5.94,1.24,62.98,0,15,15,10,15,ABOVE
+Sentia ASA,SNTIA.OL,Oslo Børs,Euronext official,2026-12-30,106.4,93.67,81.7855,14.531,55,4.72,1.21,19.03,0,15,15,10,15,ABOVE
+ArcticZymes Technologies ASA,AZT.OL,Oslo Børs,Euronext official,2026-12-30,24.8,22.264,20.673,7.696,55,0.68,4.8,16.01,0,10,15,15,15,ABOVE
+Eidesvik Offshore ASA,EIOF.OL,Oslo Børs,Euronext official,2026-12-30,18.9,17.3558,16.2934,6.52,55,2.9,2.32,7.71,0,15,15,15,10,ABOVE
+Atea ASA,ATEA.OL,Oslo Børs,Euronext official,2026-12-30,193.4,170.5864,160.7949,6.089,55,2.75,1.28,14.33,0,15,15,10,15,ABOVE
+Solstad Maritime ASA,SOMA.OL,Oslo Børs,Euronext official,2026-12-30,32.15,28.2964,26.7409,5.817,55,2.96,1.44,10.8,0,15,15,10,15,ABOVE
+Medistim ASA,MEDI.OL,Oslo Børs,Euronext official,2026-12-30,351.0,326.803,255.4507,27.932,50,6.1,1.07,34.31,0,15,15,5,15,ABOVE
+Veidekke ASA,VEI.OL,Oslo Børs,Euronext official,2026-12-30,251.5,229.52,200.1475,14.675,50,3.15,1.02,11.42,0,15,15,5,15,ABOVE
+Smartoptics Group ASA,SMOP.OL,Oslo Børs,Euronext official,2026-12-30,68.4,56.702,50.8372,11.536,50,5.61,1.11,34.61,0,15,15,5,15,ABOVE
+SATS ASA,SATS.OL,Oslo Børs,Euronext official,2026-12-30,49.1,46.251,43.0485,7.439,50,1.51,1.06,10.52,0,15,15,5,15,ABOVE
+Subsea 7 SA,SUBC.OL,Oslo Børs,Euronext official,2026-12-30,413.6,347.648,325.9719,6.65,50,4.44,1.04,21.71,0,15,15,5,15,ABOVE
+ININ GROUP AS,ININ.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,3.5,3.3124,3.1871,3.933,50,1.05,1.77,3.14,0,15,15,15,5,ABOVE
+Cloudberry Clean Energy ASA,CLOUD.OL,Oslo Børs,Euronext official,2026-12-30,14.04,12.9016,12.7062,1.538,50,0.46,1.49,13.02,0,10,15,10,15,ABOVE / CLOSE
+3030 DVD AS,DVD.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,2.365,2.4465,1.7184,42.371,48,7.33,1.37,53.49,0,15,8,10,15,ABOVE
+Hunter Group ASA,HUNT.OL,Euronext Expand Oslo,Euronext official,2026-12-30,34.65,21.199,11.964,77.189,45,24.25,0.8,78.75,0,15,15,0,15,ABOVE
+Okeanis Eco Tankers Corp.,OET.OL,Oslo Børs,Euronext official,2026-12-30,963.0,827.0545,633.5157,30.55,45,6.35,0.67,19.15,0,15,15,0,15,ABOVE
+Zaptec ASA,ZAP.OL,Oslo Børs,Euronext official,2026-12-30,77.9,62.42,50.0649,24.678,45,8.81,0.9,19.89,0,15,15,0,15,ABOVE
+Goodtech ASA,GOD.OL,Oslo Børs,Euronext official,2026-12-30,17.8,15.321,12.4482,23.078,45,6.4,0.94,21.73,0,15,15,0,15,ABOVE
+OKEA ASA,OKEA.OL,Oslo Børs,Euronext official,2026-12-30,50.7,45.9539,38.5943,19.069,45,5.46,0.84,27.38,0,15,15,0,15,ABOVE
+Endúr ASA,ENDUR.OL,Oslo Børs,Euronext official,2026-12-30,166.6,141.32,119.4173,18.341,45,4.32,0.77,47.57,0,15,15,0,15,ABOVE
+KID ASA,KID.OL,Oslo Børs,Euronext official,2026-12-30,153.8,146.5508,128.3032,14.222,45,2.87,0.62,25.86,0,15,15,0,15,ABOVE
+DNO ASA,DNO.OL,Oslo Børs,Euronext official,2026-12-30,21.66,21.2618,18.696,13.724,45,3.04,0.64,10.25,0,15,15,0,15,ABOVE
+Odfjell Drilling Ltd,ODL.OL,Oslo Børs,Euronext official,2026-12-30,113.0,104.5025,93.3176,11.986,45,1.41,0.85,10.03,0,15,15,0,15,ABOVE
+CMB.TECH NV,CMBTO.OL,Oslo Børs,Euronext official,2026-12-30,219.0,175.858,157.0432,11.981,45,4.14,0.83,14.17,0,15,15,0,15,ABOVE
+Bouvet ASA,BOUV.OL,Oslo Børs,Euronext official,2026-12-30,56.6,51.4992,47.2759,8.933,45,1.47,0.71,15.3,0,15,15,0,15,ABOVE
+Solstad Offshore ASA,SOFF.OL,Oslo Børs,Euronext official,2026-12-30,78.2,70.0928,64.6123,8.482,45,3.81,1.05,9.76,0,15,15,5,10,ABOVE
+Paratus Energy Services Ltd.,PLSV.OL,Oslo Børs,Euronext official,2026-12-30,53.4,48.7928,45.1278,8.121,45,2.36,0.92,12.92,0,15,15,0,15,ABOVE
+DOF Group ASA,DOFG.OL,Oslo Børs,Euronext official,2026-12-30,154.9,134.059,124.5777,7.611,45,2.7,0.86,20.1,0,15,15,0,15,ABOVE
+Soiltech ASA,STECH.OL,Oslo Børs,Euronext official,2026-12-30,98.6,92.436,86.717,6.595,45,1.59,0.87,16.47,0,15,15,0,15,ABOVE
+Protector Forsikring ASA,PROT.OL,Oslo Børs,Euronext official,2026-12-30,529.0,486.2103,468.1201,3.864,45,0.66,1.03,20.14,0,10,15,5,15,ABOVE
+BEWi ASA,BEWI.OL,Oslo Børs,Euronext official,2026-12-30,18.3,17.7182,17.1687,3.2,45,1.89,1.97,-12.2,0,15,15,15,0,ABOVE
+Pioneer Property Group ASA,PPG.OL,Euronext Expand Oslo,Euronext official,2026-12-30,105.0,103.9792,101.2408,2.705,45,1.02,1.77,-4.11,0,15,15,15,0,ABOVE
+TGS ASA,TGS.OL,Oslo Børs,Euronext official,2026-12-30,156.2,137.8719,135.6496,1.638,45,2.65,0.74,10.97,0,15,15,0,15,ABOVE / CLOSE
+Polaris Media ASA,POL.OL,Oslo Børs,Euronext official,2026-12-30,62.0,59.912,59.4211,0.826,45,1.23,1.33,0.61,0,15,15,10,5,ABOVE / CLOSE
+Frontline plc,FRO.OL,Oslo Børs,Euronext official,2026-12-30,546.8,468.7132,402.5044,16.449,40,3.94,0.84,9.83,0,15,15,0,10,ABOVE
+AutoStore Holdings Ltd.,AUTO.OL,Oslo Børs,Euronext official,2026-12-30,17.77,15.8524,13.7231,15.516,40,4.48,0.57,9.02,0,15,15,0,10,ABOVE
+Bonheur ASA,BONHR.OL,Oslo Børs,Euronext official,2026-12-30,301.0,279.48,252.0391,10.888,40,1.81,0.77,8.89,0,15,15,0,10,ABOVE
+SPAREBANK 1 NORD-NORGE,NONG.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,188.92,181.5776,164.722,10.233,40,2.09,1.14,2.6,0,15,15,5,5,ABOVE
+NORDIC AQUA PARTNERS AS,NOAP.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,96.4,93.388,85.16,9.662,40,2.01,0.44,6.02,0,15,15,0,10,ABOVE
+Oncoinvent ASA,ONCIN.OL,Oslo Børs,Euronext official,2026-12-30,96.4,75.826,69.2845,9.442,40,6.59,0.96,7.86,0,15,15,0,10,ABOVE
+Kongsberg Gruppen ASA,KOG.OL,Oslo Børs,Euronext official,2026-12-30,406.6,358.67,328.7994,9.085,40,0.18,0.86,21.55,0,10,15,0,15,ABOVE
+Gjensidige Forsikring ASA,GJF.OL,Oslo Børs,Euronext official,2026-12-30,295.6,280.068,269.1061,4.073,40,1.45,0.98,8.66,0,15,15,0,10,ABOVE
+AURSKOG SPAREBANK,AURG.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,269.0,262.349,257.9863,1.691,40,0.62,1.97,-1.49,0,10,15,15,0,ABOVE / CLOSE
+Borregaard ASA,BRG.OL,Oslo Børs,Euronext official,2026-12-30,163.6,154.416,154.0387,0.245,40,-0.75,0.87,0.54,20,0,15,0,5,NEW GOLDEN CROSS
+Pexip Holding ASA,PEXIP.OL,Oslo Børs,Euronext official,2026-12-30,83.1,74.618,74.4981,0.161,40,2.86,0.92,6.89,0,15,15,0,10,ABOVE / CLOSE
+Fjord Defence Group ASA,DFENS.OL,Oslo Børs,Euronext official,2026-12-30,17.0,13.782,14.9037,-7.526,40,0.17,3.53,17.63,0,10,0,15,15,BELOW
+NORCOD,NCOD.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,20.0,20.113,13.3838,50.278,38,7.36,0.27,41.5,0,15,8,0,15,ABOVE
+Wilh. Wilhelmsen Holding ASA,WWI.OL,Oslo Børs,Euronext official,2026-12-30,1012.0,914.5868,794.95,15.05,35,2.98,0.6,2.23,0,15,15,0,5,ABOVE
+BW LPG Limited,BWLPG.OL,Oslo Børs,Euronext official,2026-12-30,245.6,215.8572,192.2609,12.273,35,4.28,0.98,2.35,0,15,15,0,5,ABOVE
+Mowi ASA,MOWI.OL,Oslo Børs,Euronext official,2026-12-30,225.8,222.8617,203.8441,9.329,35,0.47,0.96,6.6,0,10,15,0,10,ABOVE
+BYGGMA,BMA.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,26.8,23.88,21.9905,8.592,35,4.22,1.15,-1.68,0,15,15,5,0,ABOVE
+SPAREBANK 1 SMN,MING.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,224.05,219.239,205.8478,6.505,35,1.1,1.04,-2.88,0,15,15,5,0,ABOVE
+NRC Group ASA,NRC.OL,Oslo Børs,Euronext official,2026-12-30,10.56,9.3402,8.7996,6.144,35,1.77,0.77,2.97,0,15,15,0,5,ABOVE
+Storebrand ASA,STB.OL,Oslo Børs,Euronext official,2026-12-30,209.2,200.758,190.0735,5.621,35,1.73,0.91,2.89,0,15,15,0,5,ABOVE
+Himalaya Shipping Ltd,HSHP.OL,Oslo Børs,Euronext official,2026-12-30,179.2,155.8099,147.5709,5.583,35,2.34,0.79,0.2,0,15,15,0,5,ABOVE
+Jinhui Shipping and Transportation Limit,JIN.OL,Oslo Børs,Euronext official,2026-12-30,6.82,6.6848,6.3879,4.648,35,1.76,1.16,-2.53,0,15,15,5,0,ABOVE
+BALTIC SEA PROPERTIES,BALT.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,49.8,48.548,47.2842,2.673,35,0.7,1.47,-5.96,0,10,15,10,0,ABOVE
+NORAM DRILLING AS,NORAM.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,46.35,43.8942,43.0195,2.033,35,1.81,0.77,2.8,0,15,15,0,5,ABOVE
+Nordic Semiconductor ASA,NOD.OL,Oslo Børs,Euronext official,2026-12-30,193.8,179.74,176.769,1.681,35,2.46,0.82,0.46,0,15,15,0,5,ABOVE / CLOSE
+Voss Veksel- og Landmandsbank ASA,VVL.OL,Oslo Børs,Euronext official,2026-12-30,472.0,438.12,450.7753,-2.807,35,1.14,4.45,4.21,0,15,0,15,5,BELOW
+SpareBank 1 Sør-Norge ASA,SB1NO.OL,Oslo Børs,Euronext official,2026-12-30,227.0,230.21,212.2601,8.457,33,1.47,1.27,-5.34,0,15,8,10,0,ABOVE
+Wallenius Wilhelmsen ASA,WAWI.OL,Oslo Børs,Euronext official,2026-12-30,181.4,167.846,149.0135,12.638,30,3.02,0.39,-6.27,0,15,15,0,0,ABOVE
+HUDDLESTOCK FINTECH,HUDL.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,0.57,0.6574,0.5862,12.159,30,0.48,1.56,4.91,0,10,0,15,5,ABOVE
+Hafnia Limited,HAFNI.OL,Oslo Børs,Euronext official,2026-12-30,92.35,89.1557,80.3935,10.899,30,2.05,0.52,-9.61,0,15,15,0,0,ABOVE
+CAMBI ASA,CAMBI.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,24.9,23.9959,21.7299,10.428,30,3.39,0.54,-1.96,0,15,15,0,0,ABOVE
+MÅSØVAL AS,MAS.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,38.8,38.622,35.682,8.239,30,4.48,0.62,-3.45,0,15,15,0,0,ABOVE
+Höegh Autoliners ASA,HAUTO.OL,Oslo Børs,Euronext official,2026-12-30,176.9,167.8742,155.4047,8.024,30,3.18,0.91,-9.49,0,15,15,0,0,ABOVE
+Hexagon Composites ASA,HEX.OL,Oslo Børs,Euronext official,2026-12-30,13.08,12.0234,11.2008,7.344,30,3.91,0.88,-3.05,0,15,15,0,0,ABOVE
+DNB Bank ASA,DNB.OL,Oslo Børs,Euronext official,2026-12-30,321.8,321.726,303.4067,6.038,30,1.35,0.99,-3.66,0,15,15,0,0,ABOVE
+INSTABANK,INSTA.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,4.49,4.7778,4.5536,4.924,30,1.26,36.75,-14.85,0,15,0,15,0,ABOVE
+Awilco LNG ASA,ALNG.OL,Euronext Expand Oslo,Euronext official,2026-12-30,3.72,3.7174,3.5483,4.766,30,0.62,0.52,2.27,0,10,15,0,5,ABOVE
+Arendals Fossekompani ASA,AFK.OL,Oslo Børs,Euronext official,2026-12-30,193.0,188.31,181.513,3.745,30,1.31,0.56,-4.51,0,15,15,0,0,ABOVE
+SoftwareOne Holding AG,SWON.OL,Oslo Børs,Euronext official,2026-12-30,99.8,99.412,97.1927,2.283,30,1.13,0.32,-2.46,0,15,15,0,0,ABOVE
+AASEN SPAREBANK,AASB.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,140.0,138.2444,136.1898,1.509,30,0.71,1.06,-1.85,0,10,15,5,0,ABOVE / CLOSE
+Elkem ASA,ELK.OL,Oslo Børs,Euronext official,2026-12-30,34.9,32.2036,31.7895,1.303,30,1.43,0.71,-2.91,0,15,15,0,0,ABOVE / CLOSE
+Orkla ASA,ORK.OL,Oslo Børs,Euronext official,2026-12-30,111.4,104.732,103.6177,1.075,30,-0.95,0.93,14.49,0,0,15,0,15,ABOVE / CLOSE
+PetroNor E&P ASA,PNOR.OL,Oslo Børs,Euronext official,2026-12-30,12.28,11.6556,11.5452,0.956,30,2.75,0.47,-5.72,0,15,15,0,0,ABOVE / CLOSE
+Kongsberg Automotive ASA,KOA.OL,Oslo Børs,Euronext official,2026-12-30,2.14,2.0371,2.0299,0.356,30,-0.13,1.39,0.12,0,0,15,10,5,ABOVE / CLOSE
+GOLDEN ENERGY OFFSHORE SERVICES,GEOS.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,6.55,6.309,6.4088,-1.557,30,1.63,1.92,-4.01,0,15,0,15,0,APPROACHING
+Havila Shipping ASA,HAVI.OL,Oslo Børs,Euronext official,2026-12-30,1.4,0.8404,1.0819,-22.315,30,-1.43,11.6,27.78,0,0,0,15,15,BELOW
+Techstep ASA,TECH.OL,Oslo Børs,Euronext official,2026-12-30,2.77,1.744,5.2846,-66.998,30,-14.86,3.12,44.1,0,0,0,15,15,BELOW
+SalMar ASA,SALM.OL,Oslo Børs,Euronext official,2026-12-30,555.5,576.36,546.4991,5.464,28,0.07,1.35,-8.44,0,10,8,10,0,ABOVE
+Vår Energi ASA,VAR.OL,Oslo Børs,Euronext official,2026-12-30,45.78,47.8516,45.7301,4.639,28,2.29,1.1,-12.94,0,15,8,5,0,ABOVE
+Odfjell SE,ODF.OL,Oslo Børs,Euronext official,2026-12-30,139.6,123.632,115.8437,6.723,25,0.99,0.75,-0.91,0,10,15,0,0,ABOVE
+Elopak ASA,ELO.OL,Oslo Børs,Euronext official,2026-12-30,39.2,36.706,35.5807,3.163,25,-3.14,0.87,8.02,0,0,15,0,10,ABOVE
+Stolt-Nielsen Limited,SNI.OL,Oslo Børs,Euronext official,2026-12-30,358.0,332.517,322.7645,3.022,25,0.34,0.66,-9.55,0,10,15,0,0,ABOVE
+StrongPoint ASA,STRO.OL,Oslo Børs,Euronext official,2026-12-30,9.52,10.4486,10.2609,1.829,25,0.53,7.53,-8.41,0,10,0,15,0,ABOVE / CLOSE
+Saga Pure ASA,SAGA.OL,Oslo Børs,Euronext official,2026-12-30,1.59,1.5707,1.5443,1.713,25,0.66,0.29,-2.98,0,10,15,0,0,ABOVE / CLOSE
+B2 Impact ASA,B2I.OL,Oslo Børs,Euronext official,2026-12-30,24.5,23.938,23.6294,1.306,25,0.79,0.42,-4.11,0,10,15,0,0,ABOVE / CLOSE
+SPAREBANKEN MØRE,MORG.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,114.94,110.7376,111.2763,-0.484,25,0.34,1.74,-1.56,0,10,0,15,0,APPROACHING
+Link Mobility Group Holding ASA,LINK.OL,Oslo Børs,Euronext official,2026-12-30,24.22,24.4476,24.597,-0.608,25,1.17,1.33,-1.16,0,15,0,10,0,APPROACHING
+Akastor ASA,AKAST.OL,Oslo Børs,Euronext official,2026-12-30,10.88,9.8667,10.1807,-3.084,25,0.57,1.22,1.1,0,10,0,10,5,BELOW
+Prosafe SE,PRS.OL,Oslo Børs,Euronext official,2026-12-30,5.2,4.2795,4.4494,-3.817,25,2.1,1.05,4.38,0,15,0,5,5,BELOW
+DOLPHIN DRILLING AS,DDRIL.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,3.19,2.337,2.4348,-4.019,25,0.8,0.78,76.21,0,10,0,0,15,BELOW
+BW Energy Limited,BWE.OL,Oslo Børs,Euronext official,2026-12-30,53.3,51.778,54.909,-5.702,25,0.04,1.57,-12.54,0,10,0,15,0,BELOW
+poLight ASA,PLT.OL,Oslo Børs,Euronext official,2026-12-30,13.52,13.7212,10.9852,24.907,23,7.56,0.66,-17.76,0,15,8,0,0,ABOVE
+CODELAB CAPITAL AS,CODE.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,4.45,4.6142,3.7834,21.957,23,4.93,0.59,-18.98,0,15,8,0,0,ABOVE
+ContextVision AB,CONTX.OL,Oslo Børs,Euronext official,2026-12-30,4.32,4.33,3.911,10.713,23,3.04,0.51,-26.72,0,15,8,0,0,ABOVE
+Equinor ASA,EQNR.OL,Oslo Børs,Euronext official,2026-12-30,395.1,397.3745,373.9456,6.265,23,2.67,0.78,-5.73,0,15,8,0,0,ABOVE
+BlueNord ASA,BNOR.OL,Oslo Børs,Euronext official,2026-12-30,520.0,540.76,512.6475,5.484,23,2.33,0.45,-14.01,0,15,8,0,0,ABOVE
+M VEST WATER AS,MVW.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,6.4,6.739,6.3992,5.31,23,1.13,0.25,-20.79,0,15,8,0,0,ABOVE
+SPAREBANK 1 HELGELAND,HELG.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,174.3,175.5972,166.777,5.289,23,0.79,1.15,-5.96,0,10,8,5,0,ABOVE
+Petrolia SE,PSE.OL,Oslo Børs,Euronext official,2026-12-30,6.1,6.1331,5.9213,3.578,23,2.62,0.77,-3.33,0,15,8,0,0,ABOVE
+Austevoll Seafood ASA,AUSS.OL,Oslo Børs,Euronext official,2026-12-30,90.0,86.774,86.1639,0.708,20,-0.36,0.75,2.1,0,0,15,0,5,ABOVE / CLOSE
+Bien Sparebank ASA,BIEN.OL,Oslo Børs,Euronext official,2026-12-30,143.0,145.16,148.2622,-2.092,20,0.37,1.37,-8.28,0,10,0,10,0,BELOW
+ANDFJORD SALMON GROUP AS,ANDF.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,29.8,27.376,28.101,-2.58,20,-0.4,2.17,3.2,0,0,0,15,5,BELOW
+Hermana Holding ASA,HERMA.OL,Oslo Børs,Euronext official,2026-12-30,16.5,14.592,15.367,-5.043,20,-1.87,5.37,4.81,0,0,0,15,5,BELOW
+Arribatec Group ASA,ARR.OL,Oslo Børs,Euronext official,2026-12-30,5.86,5.2344,5.6415,-7.217,20,-2.68,1.35,6.28,0,0,0,10,10,BELOW
+ADS MARITIME HOLDING PLC,ADS.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,2.52,2.5508,2.5025,1.93,18,0.45,0.45,-3.12,0,10,8,0,0,ABOVE / CLOSE
+Lerøy Seafood Group ASA,LSG.OL,Oslo Børs,Euronext official,2026-12-30,43.68,43.7968,42.998,1.858,18,-0.73,1.28,-4.12,0,0,8,10,0,ABOVE / CLOSE
+BERGEN CARBON SOLUTIONS AS,BCS.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,5.48,6.1272,5.4995,11.415,15,4.18,0.94,-18.57,0,15,0,0,0,ABOVE
+NORDIC HALIBUT AS,NOHAL.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,25.0,26.676,25.544,4.432,15,1.72,0.14,-16.27,0,15,0,0,0,ABOVE
+Borgestad ASA,BOR.OL,Oslo Børs,Euronext official,2026-12-30,16.15,15.7727,15.3573,2.705,15,-0.05,0.77,-2.99,0,0,15,0,0,ABOVE
+Circio Holding ASA,CRNA.OL,Oslo Børs,Euronext official,2026-12-30,9.03,9.5384,9.4184,1.274,15,7.01,0.81,-24.06,0,15,0,0,0,ABOVE / CLOSE
+MELHUS SPAREBANK,MELG.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,185.2,186.4304,186.5147,-0.045,15,0.1,1.13,-6.53,0,10,0,5,0,APPROACHING
+Odfjell Technology Ltd,OTL.OL,Oslo Børs,Euronext official,2026-12-30,64.4,60.6718,60.7688,-0.16,15,-0.17,1.43,3.76,0,0,0,10,5,APPROACHING
+Panoro Energy ASA,PEN.OL,Oslo Børs,Euronext official,2026-12-30,29.55,29.3446,29.4732,-0.436,15,1.33,0.72,-5.14,0,15,0,0,0,APPROACHING
+MPC Container Ships ASA,MPCC.OL,Oslo Børs,Euronext official,2026-12-30,23.72,24.0892,24.2472,-0.651,15,0.91,1.15,-22.63,0,10,0,5,0,APPROACHING
+S.D. Standard ETC Plc,SDSD.OL,Oslo Børs,Euronext official,2026-12-30,1.8,1.7705,1.8114,-2.259,15,-0.6,2.65,-2.7,0,0,0,15,0,BELOW
+Norwegian Air Shuttle ASA,NAS.OL,Oslo Børs,Euronext official,2026-12-30,14.72,13.0863,13.4112,-2.422,15,-0.97,0.8,16.05,0,0,0,0,15,BELOW
+JÆREN SPAREBANK,JAREN.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,319.5,328.985,337.6487,-2.566,15,-0.3,9.32,-11.85,0,0,0,15,0,BELOW
+NORBIT ASA,NORBT.OL,Oslo Børs,Euronext official,2026-12-30,192.0,171.7208,176.2915,-2.593,15,-0.67,0.84,16.51,0,0,0,0,15,BELOW
+PPI Public Property Invest AB (publ),PUBLI.OL,Oslo Børs,Euronext official,2026-12-30,18.9,17.6225,18.177,-3.051,15,-1.74,0.69,18.96,0,0,0,0,15,BELOW
+ABG Sundal Collier Holding ASA,ABG.OL,Oslo Børs,Euronext official,2026-12-30,6.98,6.9434,7.19,-3.429,15,-1.07,1.78,-9.94,0,0,0,15,0,BELOW
+Selvaag Bolig ASA,SBO.OL,Oslo Børs,Euronext official,2026-12-30,31.05,31.0,32.3713,-4.236,15,-1.11,1.61,-3.75,0,0,0,15,0,BELOW
+Napatech A/S,NAPA.OL,Oslo Børs,Euronext official,2026-12-30,40.1,38.544,40.966,-5.912,15,1.41,0.67,-19.13,0,15,0,0,0,BELOW
+BW Offshore Limited,BWO.OL,Oslo Børs,Euronext official,2026-12-30,47.2,41.4908,44.3886,-6.528,15,-1.65,0.91,12.48,0,0,0,0,15,BELOW
+Capsol Technologies ASA,CAPSL.OL,Oslo Børs,Euronext official,2026-12-30,4.0,4.2678,4.6203,-7.63,15,-1.6,1.54,-16.47,0,0,0,15,0,BELOW
+LYTIX BIOPHARMA ASA,LYTIX.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,9.12,8.3508,9.0416,-7.64,15,-1.21,5.65,-1.45,0,0,0,15,0,BELOW
+Norske Skog,NSKOG.OL,Oslo Børs,Euronext official,2026-12-30,43.6,38.243,41.978,-8.898,15,3.45,0.63,-12.39,0,15,0,0,0,BELOW
+INIFY LABORATORIES AB,INIFY.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,5.15,5.334,5.8622,-9.01,15,2.35,0.57,-8.39,0,15,0,0,0,BELOW
+Aqua Bio Technology ASA,ABTEC.OL,Euronext Expand Oslo,Euronext official,2026-12-30,4.13,4.491,4.937,-9.034,15,-6.17,2.49,-22.46,0,0,0,15,0,BELOW
+Borr Drilling Limited,BORR.OL,Oslo Børs,Euronext official,2026-12-30,47.09,39.6331,44.1005,-10.13,15,-2.02,0.74,17.75,0,0,0,0,15,BELOW
+Nykode Therapeutics ASA,NYKD.OL,Oslo Børs,Euronext official,2026-12-30,2.84,2.8886,3.253,-11.202,15,-1.47,1.74,-26.0,0,0,0,15,0,BELOW
+ACE DIGITAL AS,ACED.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,0.32,0.3649,0.4312,-15.364,15,-2.89,1.67,-21.35,0,0,0,15,0,BELOW
+ARCTIC FISH HOLDING AS,AFISH.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,19.2,21.718,26.6225,-18.422,15,-2.23,2.86,-32.83,0,0,0,15,0,BELOW
+Photocure ASA,PHO.OL,Oslo Børs,Euronext official,2026-12-30,46.0,44.131,54.6677,-19.274,15,-3.64,2.0,-14.1,0,0,0,15,0,BELOW
+ICELANDIC SALMON,ISLAX.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,45.0,49.16,61.706,-20.332,15,-3.69,2.59,-24.48,0,0,0,15,0,BELOW
+Eqva ASA,EQVA.OL,Oslo Børs,Euronext official,2026-12-30,2.24,2.3087,2.9135,-20.758,15,-3.02,1.92,-26.12,0,0,0,15,0,BELOW
+Elliptic Laboratories ASA,ELABS.OL,Oslo Børs,Euronext official,2026-12-30,1.7,2.2091,2.7883,-20.773,15,-7.79,1.98,-54.2,0,0,0,15,0,BELOW
+Ensurge Micropower ASA,ENSU.OL,Oslo Børs,Euronext official,2026-12-30,0.401,0.4636,0.5928,-21.798,15,-5.44,4.22,-34.58,0,0,0,15,0,BELOW
+GREEN MINERALS AS,GEM.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,0.84,0.9312,1.1997,-22.385,15,-3.98,2.23,-35.56,0,0,0,15,0,BELOW
+Appear ASA,APR.OL,Oslo Børs,Euronext official,2026-12-30,40.8,36.734,50.7554,-27.625,15,-4.76,0.98,17.34,0,0,0,0,15,BELOW
+Cavendish Hydrogen ASA,CAVEN.OL,Oslo Børs,Euronext official,2026-12-30,3.56,4.303,6.0164,-28.479,15,-5.02,2.21,-38.51,0,0,0,15,0,BELOW
+CYVIZ AS,CYVIZ.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,13.05,16.472,24.264,-32.113,15,-9.55,1.68,-45.69,0,0,0,15,0,BELOW
+AHTS Group Ltd.,AHTS.OL,Oslo Børs,Euronext official,2026-12-30,3.502,14.9838,23.661,-36.673,15,-30.36,4.89,-46.3,0,0,0,15,0,BELOW
+GIGANTE SALMON AS,GIGA.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,2.25,3.7916,6.1564,-38.413,15,-7.75,2.79,-61.61,0,0,0,15,0,BELOW
+KALDVIK AS,KLDVK.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,1.06,2.204,4.0929,-46.151,15,-8.41,3.18,-84.97,0,0,0,15,0,BELOW
+5th Planet Games A/S,5PG.OL,Euronext Expand Oslo,Euronext official,2026-12-30,0.463,0.6703,1.2907,-48.063,15,-3.61,2.02,-69.94,0,0,0,15,0,BELOW
+ENERGEIA AS,ENERG.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,7.0,7.6808,7.59,1.196,10,0.15,0.08,-12.22,0,10,0,0,0,ABOVE / CLOSE
+Otello Corporation ASA,OTEC.OL,Oslo Børs,Euronext official,2026-12-30,17.66,18.043,18.1337,-0.5,10,0.19,0.57,-12.8,0,10,0,0,0,APPROACHING
+Aker BP ASA,AKRBP.OL,Oslo Børs,Euronext official,2026-12-30,321.2,328.0553,330.1654,-0.639,10,0.98,0.75,-9.61,0,10,0,0,0,APPROACHING
+HAUGESUND SPAREBANK,HGSB.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,157.8,156.6612,158.7624,-1.324,10,0.15,0.22,-7.53,0,10,0,0,0,APPROACHING
+Telenor ASA,TEL.OL,Oslo Børs,Euronext official,2026-12-30,138.6,133.584,137.0152,-2.504,10,-1.85,0.81,6.77,0,0,0,0,10,BELOW
+Vow ASA,VOW.OL,Oslo Børs,Euronext official,2026-12-30,2.235,2.3589,2.4224,-2.621,10,-2.54,1.38,-33.92,0,0,0,10,0,BELOW
+Vend Marketplaces ASA,VEND.OL,Oslo Børs,Euronext official,2026-12-30,235.2,227.352,236.315,-3.793,10,-0.4,0.58,5.6,0,0,0,0,10,BELOW
+Aqualis ASA,AQUA.OL,Oslo Børs,Euronext official,2026-12-30,7.98,8.3724,8.7668,-4.499,10,-1.19,1.48,-10.19,0,0,0,10,0,BELOW
+Constellation Oil Services Holding S.A.,COSH.OL,Oslo Børs,Euronext official,2026-12-30,118.0,122.0504,130.9777,-6.816,10,-0.73,1.47,-16.3,0,0,0,10,0,BELOW
+Tomra Systems ASA,TOM.OL,Oslo Børs,Euronext official,2026-12-30,86.5,88.697,97.9964,-9.49,10,-3.18,1.27,-11.12,0,0,0,10,0,BELOW
+SED Energy Holdings Plc,ENH.OL,Oslo Børs,Euronext official,2026-12-30,6.88,6.3567,7.0238,-9.497,10,-2.12,0.72,8.66,0,0,0,0,10,BELOW
+Aker Solutions ASA,AKSO.OL,Oslo Børs,Euronext official,2026-12-30,38.96,36.7152,40.6347,-9.646,10,0.93,0.78,-10.35,0,10,0,0,0,BELOW
+AYFIE INTERNATIONAL AS,AIX.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,2.7,3.0646,3.4054,-10.008,10,-4.24,1.28,-22.99,0,0,0,10,0,BELOW
+Aker ASA,AKER.OL,Oslo Børs,Euronext official,2026-12-30,1034.0,1063.7205,1188.2046,-10.477,10,0.94,0.75,-28.58,0,10,0,0,0,BELOW
+NORWEGIAN BLOCK EXCHANGE AS,NBX.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,0.3645,0.4691,0.5267,-10.933,10,0.85,0.5,-39.88,0,10,0,0,0,BELOW
+MPC ENERGY SOLUTIONS N.V.,MPCES.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,1.5,1.5991,1.8489,-13.509,10,-2.05,1.4,-27.43,0,0,0,10,0,BELOW
+ARCTIC BIOSCIENCE AS,ABS.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,2.0,2.406,2.9,-17.034,10,-3.27,1.33,-28.63,0,0,0,10,0,BELOW
+Nordic Financials ASA,NOFIN.OL,Euronext Expand Oslo,Euronext official,2026-12-30,1.16,1.221,1.5627,-21.867,10,-3.68,1.42,-18.34,0,0,0,10,0,BELOW
+Norsk Hydro ASA,NHY.OL,Oslo Børs,Euronext official,2026-12-30,65.98,66.924,87.2501,-23.296,10,-2.3,1.23,-25.72,0,0,0,10,0,BELOW
+Dellia Group ASA,DELIA.OL,Oslo Børs,Euronext official,2026-12-30,16.48,16.958,28.1172,-39.688,10,-11.42,1.37,-21.56,0,0,0,10,0,BELOW
+GULF KEYSTONE PETROLEUM LTD,GKP.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,24.75,24.904,24.2214,2.818,8,0.0,0.6,-6.95,0,0,8,0,0,ABOVE
+Norconsult ASA,NORCO.OL,Oslo Børs,Euronext official,2026-12-30,38.95,37.001,37.369,-0.985,5,-0.16,1.16,-1.13,0,0,0,5,0,APPROACHING
+Entra ASA,ENTRA.OL,Oslo Børs,Euronext official,2026-12-30,106.6,100.428,102.6672,-2.181,5,-0.7,0.92,3.55,0,0,0,0,5,BELOW
+Bakkafrost P/f,BAKKA.OL,Oslo Børs,Euronext official,2026-12-30,412.2,427.192,439.4469,-2.789,5,-0.82,1.18,-11.45,0,0,0,5,0,BELOW
+Europris ASA,EPR.OL,Oslo Børs,Euronext official,2026-12-30,85.0,83.714,86.5213,-3.245,5,-0.18,1.01,-1.9,0,0,0,5,0,BELOW
+North Energy ASA,NORTH.OL,Euronext Expand Oslo,Euronext official,2026-12-30,2.25,2.3576,2.4519,-3.848,5,-0.63,1.0,-19.02,0,0,0,5,0,BELOW
+Webstep ASA,WSTEP.OL,Oslo Børs,Euronext official,2026-12-30,11.6,11.723,13.8864,-15.579,5,-3.35,1.07,-14.22,0,0,0,5,0,BELOW
+Hofseth BioCare ASA,HBC.OL,Oslo Børs,Euronext official,2026-12-30,0.858,1.0578,1.2703,-16.734,5,-3.27,1.15,-40.56,0,0,0,5,0,BELOW
+Thor Medical ASA,TRMED.OL,Oslo Børs,Euronext official,2026-12-30,3.405,3.6569,4.4865,-18.49,5,-2.63,1.19,-29.38,0,0,0,5,0,BELOW
+THE KINGFISH COMPANY,KING.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,0.71,0.7536,1.1126,-32.265,5,-19.67,0.3,4.52,0,0,0,0,5,BELOW
+Salmon Evolution ASA,SALME.OL,Oslo Børs,Euronext official,2026-12-30,2.39,2.4384,3.68,-33.739,5,-5.82,1.01,-34.32,0,0,0,5,0,BELOW
+Hexagon Purus ASA,HPUR.OL,Oslo Børs,Euronext official,2026-12-30,1.93,3.334,8.2457,-59.567,5,-9.44,1.18,-60.67,0,0,0,5,0,BELOW
+INDUCT,INDCT.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,0.424,0.4859,1.2928,-62.413,5,-20.6,1.17,-35.12,0,0,0,5,0,BELOW
+DESERT CONTROL AS,DSRT.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,0.3015,0.2332,0.6666,-65.017,5,-16.68,1.13,-24.51,0,0,0,5,0,BELOW
+Lifecare ASA,LIFE.OL,Oslo Børs,Euronext official,2026-12-30,0.28,0.3571,0.3493,2.219,0,-3.24,0.45,-56.43,0,0,0,0,0,ABOVE
+NORDHEALTH AS A-AKSJER,NORDH.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,24.2,25.364,25.204,0.635,0,-1.89,0.16,-7.98,0,0,0,0,0,ABOVE / CLOSE
+NIDAROS SPAREBANK,NISB.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,97.96,103.2628,104.2395,-0.937,0,-0.05,0.2,-10.93,0,0,0,0,0,APPROACHING
+Scana ASA,SCANA.OL,Oslo Børs,Euronext official,2026-12-30,1.425,1.418,1.4412,-1.611,0,-0.77,0.14,-9.92,0,0,0,0,0,APPROACHING
+FLEKKEFJORD SPAREBANK,FFSB.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,114.7,113.896,116.4865,-2.224,0,-0.26,0.63,-5.82,0,0,0,0,0,BELOW
+Gyldendal ASA,GYL.OL,Oslo Børs,Euronext official,2026-12-30,410.0,408.24,423.3456,-3.568,0,-1.14,0.34,-12.37,0,0,0,0,0,BELOW
+RomReal Ltd.,ROM.OL,Euronext Expand Oslo,Euronext official,2026-12-30,2.58,2.5564,2.6764,-4.484,0,-0.58,0.03,-10.0,0,0,0,0,0,BELOW
+Vistin Pharma ASA,VISTN.OL,Oslo Børs,Euronext official,2026-12-30,18.85,18.4105,19.3139,-4.678,0,-0.78,0.65,-0.87,0,0,0,0,0,BELOW
+KRAFT BANK ASA,KRAB.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,12.1,12.222,12.9277,-5.459,0,-0.75,0.92,-11.02,0,0,0,0,0,BELOW
+Itera ASA,ITERA.OL,Oslo Børs,Euronext official,2026-12-30,5.72,5.8007,6.1768,-6.087,0,-1.72,0.96,-5.21,0,0,0,0,0,BELOW
+GRONG SPAREBANK,GRONG.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,174.98,173.5804,185.2931,-6.321,0,-0.18,0.12,-8.88,0,0,0,0,0,BELOW
+Komplett ASA,KOMPL.OL,Oslo Børs,Euronext official,2026-12-30,6.6,6.6604,7.1159,-6.401,0,-5.63,0.42,-11.54,0,0,0,0,0,BELOW
+Kitron ASA,KIT.OL,Oslo Børs,Euronext official,2026-12-30,95.6,90.635,96.8391,-6.407,0,-0.97,0.98,-8.05,0,0,0,0,0,BELOW
+Questerre Energy Corporation,QEC.OL,Oslo Børs,Euronext official,2026-12-30,1.562,1.7489,1.8717,-6.56,0,-1.24,0.56,-30.82,0,0,0,0,0,BELOW
+Reach Subsea ASA,REACH.OL,Oslo Børs,Euronext official,2026-12-30,5.37,5.3813,5.8323,-7.734,0,-2.3,0.89,-23.19,0,0,0,0,0,BELOW
+Multiconsult ASA,MULTI.OL,Oslo Børs,Euronext official,2026-12-30,137.0,133.724,146.1788,-8.52,0,-1.26,0.36,-9.48,0,0,0,0,0,BELOW
+BEVEST ASA,BINT.OL,Oslo Børs,Euronext official,2026-12-30,19.65,20.409,22.8512,-10.687,0,-2.6,0.79,-16.24,0,0,0,0,0,BELOW
+LUMI EDUCATION GROUP AS,LUMI.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,15.5,15.858,17.998,-11.89,0,-1.86,0.09,-19.45,0,0,0,0,0,BELOW
+Scatec ASA,SCATC.OL,Oslo Børs,Euronext official,2026-12-30,93.05,88.13,100.24,-12.081,0,-2.57,0.61,-11.57,0,0,0,0,0,BELOW
+HAVILA KYSTRUTEN AS,HKY.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,44.0,44.868,51.166,-12.309,0,-1.98,0.83,-15.76,0,0,0,0,0,BELOW
+Yara International ASA,YAR.OL,Oslo Børs,Euronext official,2026-12-30,402.7,393.592,449.7864,-12.494,0,-1.6,0.98,-10.13,0,0,0,0,0,BELOW
+Northern Ocean Ltd.,NOL.OL,Oslo Børs,Euronext official,2026-12-30,6.84,6.6172,7.5704,-12.591,0,-3.3,0.05,-12.37,0,0,0,0,0,BELOW
+"HSPG.OL,0P0000EEEH,0",HSPG.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,115.0,121.2728,138.9955,-12.751,0,-2.3,0.93,-12.81,0,0,0,0,0,BELOW
+Magnora ASA,MGN.OL,Oslo Børs,Euronext official,2026-12-30,21.2,19.984,23.2697,-14.12,0,-0.14,0.46,-6.72,0,0,0,0,0,BELOW
+Axactor ASA,ACR.OL,Oslo Børs,Euronext official,2026-12-30,4.75,4.2944,5.0076,-14.242,0,-5.53,0.56,-4.92,0,0,0,0,0,BELOW
+HAV GROUP ASA,HAV.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,10.65,10.3472,12.1216,-14.638,0,-0.12,0.34,-15.3,0,0,0,0,0,BELOW
+Observe Medical ASA,OBSRV.OL,Euronext Expand Oslo,Euronext official,2026-12-30,0.872,0.8409,0.987,-14.802,0,-0.47,0.27,-10.98,0,0,0,0,0,BELOW
+NEL ASA,NEL.OL,Oslo Børs,Euronext official,2026-12-30,1.768,1.8886,2.2546,-16.234,0,-0.93,0.87,-20.96,0,0,0,0,0,BELOW
+Zelluna ASA,ZLNA.OL,Oslo Børs,Euronext official,2026-12-30,15.2,16.595,20.0824,-17.365,0,-0.11,0.89,-29.17,0,0,0,0,0,BELOW
+Pareto Bank ASA,PARB.OL,Oslo Børs,Euronext official,2026-12-30,50.4,48.94,61.0994,-19.901,0,-4.45,0.82,-12.22,0,0,0,0,0,BELOW
+Envipco Holding N.V.,ENVIP.OL,Oslo Børs,Euronext official,2026-12-30,31.65,33.269,41.598,-20.023,0,-4.36,0.65,-25.83,0,0,0,0,0,BELOW
+Grieg Seafood ASA,GSF.OL,Oslo Børs,Euronext official,2026-12-30,21.04,21.9984,28.2198,-22.046,0,-5.18,0.91,-23.94,0,0,0,0,0,BELOW
+Archer Limited,ARCH.OL,Oslo Børs,Euronext official,2026-12-30,17.02,17.41,22.4937,-22.601,0,-3.11,0.71,-27.48,0,0,0,0,0,BELOW
+Agilyx ASA,AGLX.OL,Oslo Børs,Euronext official,2026-12-30,13.5,13.104,17.1551,-23.614,0,-0.34,0.75,-22.22,0,0,0,0,0,BELOW
+Otovo ASA,OTOVO.OL,Oslo Børs,Euronext official,2026-12-30,6.64,7.6488,10.1227,-24.44,0,-5.34,0.51,-38.35,0,0,0,0,0,BELOW
+BARRAMUNDI GROUP LTD.,BARRA.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,0.386,0.4471,0.6142,-27.206,0,-8.81,0.5,-25.47,0,0,0,0,0,BELOW
+Navamedic ASA,NAVA.OL,Oslo Børs,Euronext official,2026-12-30,10.5,10.922,15.2315,-28.293,0,-6.39,0.34,-29.19,0,0,0,0,0,BELOW
+Interoil Exploration and Production ASA,IOX.OL,Oslo Børs,Euronext official,2026-12-30,1.53,1.9296,2.8337,-31.905,0,-3.79,0.43,-45.32,0,0,0,0,0,BELOW
+EAM SOLAR AS,EAM.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,0.648,0.6328,1.0502,-39.741,0,-5.85,0.69,-17.51,0,0,0,0,0,BELOW
+HUDDLY AS,HDLY.OL,Growth/Oslo candidate,Yahoo candidate,2026-12-30,10.4,13.294,24.033,-44.684,0,-4.69,0.34,-60.34,0,0,0,0,0,BELOW
+Nordic Mining ASA,NOM.OL,Oslo Børs,Euronext official,2026-12-30,0.3,0.4261,5.0354,-91.538,0,-17.65,0.59,-71.85,0,0,0,0,0,BELOW

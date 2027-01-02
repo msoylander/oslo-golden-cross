@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-31T23:52:19.899056+00:00",
+  "generated_utc": "2027-01-02T00:00:33.034315+00:00",
   "universe_count": 246,
   "screened_count": 246,
   "scored_count": 240,
@@ -3624,7 +3624,7 @@
       "debt_equity": 393.387,
       "current_ratio": 1.037,
       "dividend_yield": 0.0616,
-      "market_cap": 5720319488.0,
+      "market_cap": 5718739456.0,
       "price": 32.45,
       "currency": "NOK",
       "error": null
@@ -3984,7 +3984,7 @@
       "debt_equity": 17.662,
       "current_ratio": 1.067,
       "dividend_yield": 0.0,
-      "market_cap": 2436849152.0,
+      "market_cap": 2433957120.0,
       "price": 24.1,
       "currency": "NOK",
       "error": null
